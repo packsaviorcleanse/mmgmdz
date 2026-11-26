@@ -1,0 +1,301 @@
+{
+  "config": {
+    "font": "serif",
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 13,
+      "gridColor": "#e0e0e0",
+      "domainColor": "#333333"
+    },
+    "legend": {
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "title": {
+      "fontSize": 14,
+      "anchor": "start",
+      "fontWeight": "normal"
+    },
+    "view": {
+      "stroke": null,
+      "continuousWidth": 400,
+      "continuousHeight": 300,
+      "strokeWidth": 0
+    },
+    "mark": {
+      "tooltip": true
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rect"
+      },
+      "encoding": {
+        "color": {
+          "field": "rho",
+          "scale": {
+            "domain": [
+              -1,
+              1
+            ],
+            "scheme": "blueorange"
+          },
+          "title": "Spearman \u03c1",
+          "type": "quantitative"
+        },
+        "tooltip": [
+          {
+            "field": "metric1",
+            "title": "Metric 1",
+            "type": "ordinal"
+          },
+          {
+            "field": "metric2",
+            "title": "Metric 2",
+            "type": "ordinal"
+          },
+          {
+            "field": "rho",
+            "format": ".3f",
+            "title": "Spearman \u03c1",
+            "type": "quantitative"
+          },
+          {
+            "field": "p_value",
+            "format": ".4f",
+            "title": "p-value",
+            "type": "quantitative"
+          }
+        ],
+        "x": {
+          "field": "metric1",
+          "sort": [
+            "Score",
+            "Cost (USD)",
+            "Total Tokens",
+            "Duration (s)"
+          ],
+          "title": "",
+          "type": "ordinal"
+        },
+        "y": {
+          "field": "metric2",
+          "sort": [
+            "Score",
+            "Cost (USD)",
+            "Total Tokens",
+            "Duration (s)"
+          ],
+          "title": "",
+          "type": "ordinal"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "baseline": "middle",
+        "fontSize": 7
+      },
+      "encoding": {
+        "color": {
+          "value": "black"
+        },
+        "text": {
+          "field": "label",
+          "type": "nominal"
+        },
+        "x": {
+          "field": "metric1",
+          "sort": [
+            "Score",
+            "Cost (USD)",
+            "Total Tokens",
+            "Duration (s)"
+          ],
+          "type": "ordinal"
+        },
+        "y": {
+          "field": "metric2",
+          "sort": [
+            "Score",
+            "Cost (USD)",
+            "Total Tokens",
+            "Duration (s)"
+          ],
+          "type": "ordinal"
+        }
+      }
+    }
+  ],
+  "data": {
+    "name": "data-d0380aa43556811a5e408c94c9982e48"
+  },
+  "title": "Metric Correlation Heatmap (Spearman \u03c1)",
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.1.0.json",
+  "datasets": {
+    "data-d0380aa43556811a5e408c94c9982e48": [
+      {
+        "agent_model": "claude-haiku-4-5",
+        "metric1": "Score",
+        "metric2": "Score",
+        "rho": 1.0,
+        "p_value": 0.0,
+        "label": "1.00",
+        "p_value_corrected": 0.0,
+        "significant": true
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "metric1": "Score",
+        "metric2": "Cost (USD)",
+        "rho": -0.49338666386334223,
+        "p_value": 2.4583944197362696e-67,
+        "label": "-0.49",
+        "p_value_corrected": 1.9667155357890156e-66,
+        "significant": true
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "metric1": "Score",
+        "metric2": "Total Tokens",
+        "rho": -0.37826783510659623,
+        "p_value": 4.553806198555009e-38,
+        "label": "-0.38",
+        "p_value_corrected": 1.8215224794220037e-37,
+        "significant": true
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "metric1": "Score",
+        "metric2": "Duration (s)",
+        "rho": -0.344147536600229,
+        "p_value": 2.174001998815084e-31,
+        "label": "-0.34",
+        "p_value_corrected": 4.348003997630168e-31,
+        "significant": true
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "metric1": "Cost (USD)",
+        "metric2": "Score",
+        "rho": -0.4933866638633422,
+        "p_value": 2.4583944197362696e-67,
+        "label": "-0.49",
+        "p_value_corrected": 1.9667155357890156e-66,
+        "significant": true
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "metric1": "Cost (USD)",
+        "metric2": "Cost (USD)",
+        "rho": 0.9999999999999998,
+        "p_value": 0.0,
+        "label": "1.00",
+        "p_value_corrected": 0.0,
+        "significant": true
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "metric1": "Cost (USD)",
+        "metric2": "Total Tokens",
+        "rho": 0.8658610664210289,
+        "p_value": 0.0,
+        "label": "0.87",
+        "p_value_corrected": 0.0,
+        "significant": true
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "metric1": "Cost (USD)",
+        "metric2": "Duration (s)",
+        "rho": 0.5540398459036935,
+        "p_value": 6.452964128615768e-88,
+        "label": "0.55",
+        "p_value_corrected": 6.452964128615768e-87,
+        "significant": true
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "metric1": "Total Tokens",
+        "metric2": "Score",
+        "rho": -0.3782678351065962,
+        "p_value": 4.5538061985553067e-38,
+        "label": "-0.38",
+        "p_value_corrected": 1.8215224794220037e-37,
+        "significant": true
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "metric1": "Total Tokens",
+        "metric2": "Cost (USD)",
+        "rho": 0.865861066421029,
+        "p_value": 0.0,
+        "label": "0.87",
+        "p_value_corrected": 0.0,
+        "significant": true
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "metric1": "Total Tokens",
+        "metric2": "Total Tokens",
+        "rho": 1.0,
+        "p_value": 0.0,
+        "label": "1.00",
+        "p_value_corrected": 0.0,
+        "significant": true
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "metric1": "Total Tokens",
+        "metric2": "Duration (s)",
+        "rho": 0.43786061682262833,
+        "p_value": 8.27535933787045e-52,
+        "label": "0.44",
+        "p_value_corrected": 4.9652156027222696e-51,
+        "significant": true
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "metric1": "Duration (s)",
+        "metric2": "Score",
+        "rho": -0.344147536600229,
+        "p_value": 2.174001998815084e-31,
+        "label": "-0.34",
+        "p_value_corrected": 4.348003997630168e-31,
+        "significant": true
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "metric1": "Duration (s)",
+        "metric2": "Cost (USD)",
+        "rho": 0.5540398459036935,
+        "p_value": 6.452964128615768e-88,
+        "label": "0.55",
+        "p_value_corrected": 6.452964128615768e-87,
+        "significant": true
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "metric1": "Duration (s)",
+        "metric2": "Total Tokens",
+        "rho": 0.43786061682262833,
+        "p_value": 8.27535933787045e-52,
+        "label": "0.44",
+        "p_value_corrected": 4.9652156027222696e-51,
+        "significant": true
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "metric1": "Duration (s)",
+        "metric2": "Duration (s)",
+        "rho": 0.9999999999999998,
+        "p_value": 0.0,
+        "label": "1.00",
+        "p_value_corrected": 0.0,
+        "significant": true
+      }
+    ]
+  }
+}

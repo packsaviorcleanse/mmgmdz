@@ -1,0 +1,8 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+name: junior-implementation-engineer
+description: 'L5 agent: junior-implementation-engineer'
+extends_previous: true
+resources:
+  agents:
+    levels:
+      - 5

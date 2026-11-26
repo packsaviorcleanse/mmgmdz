@@ -1,0 +1,8 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+name: log-analyzer
+description: 'L4 agent: log-analyzer'
+extends_previous: true
+resources:
+  agents:
+    levels:
+      - 4

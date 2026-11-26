@@ -1,0 +1,8 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+name: B13 agentic-loops
+description: Individual block B13 test
+extends_previous: false
+resources:
+  claude_md:
+    blocks:
+      - B13

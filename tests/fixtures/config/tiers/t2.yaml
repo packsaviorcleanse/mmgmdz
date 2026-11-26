@@ -1,0 +1,8 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Test fixture: Tier 2 (Tooling)
+tier: "t2"
+name: "Tooling"
+description: "External tools and MCP servers"
+uses_tools: true
+uses_delegation: false
+uses_hierarchy: false

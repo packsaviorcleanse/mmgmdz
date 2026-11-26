@@ -1,0 +1,8 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+name: Vanilla Tool Prompt
+description: Default tool system prompt only - no custom CLAUDE.md
+extends_previous: false
+system_prompt_mode: default
+resources:
+  claude_md:
+    blocks: []

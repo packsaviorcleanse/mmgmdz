@@ -1,0 +1,241 @@
+{
+  "config": {
+    "font": "serif",
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 13,
+      "gridColor": "#e0e0e0",
+      "domainColor": "#333333"
+    },
+    "legend": {
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "title": {
+      "fontSize": 14,
+      "anchor": "start",
+      "fontWeight": "normal"
+    },
+    "view": {
+      "stroke": null,
+      "continuousWidth": 400,
+      "continuousHeight": 300
+    },
+    "mark": {
+      "tooltip": true
+    }
+  },
+  "data": {
+    "name": "data-fb12a5dd7e3292c9d686a0881e474b9b"
+  },
+  "facet": {
+    "column": {
+      "field": "agent_model",
+      "title": null,
+      "type": "nominal"
+    }
+  },
+  "spec": {
+    "mark": {
+      "type": "rect"
+    },
+    "encoding": {
+      "color": {
+        "field": "score",
+        "scale": {
+          "domain": [
+            0,
+            1
+          ],
+          "scheme": "redyellowgreen"
+        },
+        "title": "Mean Score",
+        "type": "quantitative"
+      },
+      "tooltip": [
+        {
+          "field": "agent_model",
+          "title": "Model",
+          "type": "nominal"
+        },
+        {
+          "field": "tier",
+          "title": "Tier",
+          "type": "ordinal"
+        },
+        {
+          "field": "run_number",
+          "title": "Run",
+          "type": "ordinal"
+        },
+        {
+          "field": "score",
+          "format": ".3f",
+          "title": "Mean Score",
+          "type": "quantitative"
+        }
+      ],
+      "x": {
+        "axis": {
+          "labelAngle": 0
+        },
+        "field": "run_number",
+        "title": "Run Number",
+        "type": "ordinal"
+      },
+      "y": {
+        "field": "tier",
+        "sort": [
+          "T0",
+          "T1",
+          "T2",
+          "T3",
+          "T4",
+          "T5",
+          "T6"
+        ],
+        "title": "Tier",
+        "type": "ordinal"
+      }
+    },
+    "height": 200,
+    "width": 300
+  },
+  "resolve": {
+    "scale": {
+      "color": "shared"
+    }
+  },
+  "title": "Tier Summary (Mean Across Subtests)",
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.1.0.json",
+  "datasets": {
+    "data-fb12a5dd7e3292c9d686a0881e474b9b": [
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "run_number": 1,
+        "score": 0.777654828042328
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "run_number": 2,
+        "score": 0.7880810185185185
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "run_number": 3,
+        "score": 0.761862037037037
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "run_number": 1,
+        "score": 0.8434433333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "run_number": 2,
+        "score": 0.7872077777777778
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "run_number": 3,
+        "score": 0.8180677777777777
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "run_number": 1,
+        "score": 0.8008185185185185
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "run_number": 2,
+        "score": 0.82322
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "run_number": 3,
+        "score": 0.782258888888889
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "run_number": 1,
+        "score": 0.8128436314363143
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "run_number": 2,
+        "score": 0.8065552845528455
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "run_number": 3,
+        "score": 0.8217029810298103
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "run_number": 1,
+        "score": 0.8344642857142857
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "run_number": 2,
+        "score": 0.7978801587301587
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "run_number": 3,
+        "score": 0.8288730158730159
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "run_number": 1,
+        "score": 0.8364266666666668
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "run_number": 2,
+        "score": 0.8295762962962964
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "run_number": 3,
+        "score": 0.7874133333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "run_number": 1,
+        "score": 0.8565555555555555
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "run_number": 2,
+        "score": 0.8827777777777778
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "run_number": 3,
+        "score": 0.7456666666666667
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+name: All Agents
+description: All 37 non-orchestrator agents enabled
+extends_previous: true
+resources:
+  agents:
+    levels:
+      - 2
+      - 3
+      - 4
+      - 5

@@ -1,0 +1,6 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+name: "All Tools"
+description: "All built-in tools enabled"
+extends_previous: true
+tools:
+  enabled: all

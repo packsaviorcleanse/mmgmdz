@@ -1,0 +1,5 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+name: "Best Orchestrators"
+description: "Top performing orchestrators from T4"
+extends_previous: true
+inherit_best_from: ["T4"]

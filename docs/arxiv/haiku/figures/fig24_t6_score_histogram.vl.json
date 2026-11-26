@@ -1,0 +1,1086 @@
+{
+  "config": {
+    "font": "serif",
+    "axis": {
+      "labelFontSize": 12,
+      "titleFontSize": 14,
+      "gridColor": "#e0e0e0",
+      "domainColor": "#333333"
+    },
+    "legend": {
+      "labelFontSize": 12,
+      "titleFontSize": 14
+    },
+    "title": {
+      "fontSize": 14,
+      "anchor": "start",
+      "fontWeight": "normal"
+    },
+    "view": {
+      "stroke": null,
+      "continuousWidth": 400,
+      "continuousHeight": 300,
+      "strokeWidth": 0
+    },
+    "mark": {
+      "tooltip": true
+    }
+  },
+  "layer": [
+    {
+      "data": {
+        "name": "data-40ff9d2ae108e9a75a3e98f581b4be22"
+      },
+      "mark": {
+        "type": "bar",
+        "binSpacing": 0,
+        "opacity": 0.5
+      },
+      "encoding": {
+        "color": {
+          "field": "agent_model",
+          "scale": {
+            "domain": [
+              "claude-haiku-4-5"
+            ],
+            "range": [
+              "#E45756"
+            ]
+          },
+          "title": "Agent Model",
+          "type": "nominal"
+        },
+        "tooltip": [
+          {
+            "field": "agent_model",
+            "title": "Model",
+            "type": "nominal"
+          },
+          {
+            "aggregate": "count",
+            "title": "Count",
+            "type": "quantitative"
+          }
+        ],
+        "x": {
+          "bin": {
+            "maxbins": 20
+          },
+          "field": "score",
+          "title": "Score",
+          "type": "quantitative"
+        },
+        "y": {
+          "aggregate": "count",
+          "title": "Frequency",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "data": {
+        "name": "data-fa6700c101d589234d72b5df7c8210ee"
+      },
+      "mark": {
+        "type": "line",
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "color": {
+          "field": "agent_model",
+          "scale": {
+            "domain": [
+              "claude-haiku-4-5"
+            ],
+            "range": [
+              "#E45756"
+            ]
+          },
+          "type": "nominal"
+        },
+        "x": {
+          "field": "score",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "scaled_density",
+          "type": "quantitative"
+        }
+      }
+    }
+  ],
+  "data": {
+    "name": "data-40ff9d2ae108e9a75a3e98f581b4be22"
+  },
+  "height": 400,
+  "title": "Score Distribution - T6 (with KDE Overlay)",
+  "width": 600,
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.1.0.json",
+  "datasets": {
+    "data-40ff9d2ae108e9a75a3e98f581b4be22": [
+      {
+        "experiment": "test-001",
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "subtest": "01",
+        "run_number": 1,
+        "score": 0.9313333333333333,
+        "impl_rate": 0.9857142857142858,
+        "passed": true,
+        "grade": "A",
+        "cost_usd": 0.15862654999999998,
+        "duration_seconds": 144.84896500000002,
+        "agent_duration_seconds": 15.840032,
+        "judge_duration_seconds": 129.008933,
+        "input_tokens": 20,
+        "output_tokens": 743,
+        "cache_creation_tokens": 110403,
+        "cache_read_tokens": 168878,
+        "total_tokens": 280044,
+        "exit_code": 0,
+        "api_calls": 5,
+        "num_turns": null,
+        "num_models": null,
+        "delegation_cost_ratio": null,
+        "r_prog": 0.0,
+        "strategic_drift": 0.0,
+        "cfp": 0.0,
+        "pr_revert_rate": 0.0
+      },
+      {
+        "experiment": "test-001",
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "subtest": "01",
+        "run_number": 2,
+        "score": 0.9366666666666666,
+        "impl_rate": 0.99,
+        "passed": true,
+        "grade": "A",
+        "cost_usd": 0.06489980000000001,
+        "duration_seconds": 135.370705,
+        "agent_duration_seconds": 11.146684,
+        "judge_duration_seconds": 124.224021,
+        "input_tokens": 19,
+        "output_tokens": 697,
+        "cache_creation_tokens": 29098,
+        "cache_read_tokens": 250233,
+        "total_tokens": 280047,
+        "exit_code": 0,
+        "api_calls": 5,
+        "num_turns": null,
+        "num_models": null,
+        "delegation_cost_ratio": null,
+        "r_prog": 0.0,
+        "strategic_drift": 0.0,
+        "cfp": 0.0,
+        "pr_revert_rate": 0.0
+      },
+      {
+        "experiment": "test-001",
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "subtest": "01",
+        "run_number": 3,
+        "score": 0.922,
+        "impl_rate": 0.9857142857142858,
+        "passed": true,
+        "grade": "A",
+        "cost_usd": 0.0949337,
+        "duration_seconds": 141.000519,
+        "agent_duration_seconds": 16.116943,
+        "judge_duration_seconds": 124.883576,
+        "input_tokens": 20,
+        "output_tokens": 711,
+        "cache_creation_tokens": 55160,
+        "cache_read_tokens": 224087,
+        "total_tokens": 279978,
+        "exit_code": 0,
+        "api_calls": 5,
+        "num_turns": null,
+        "num_models": null,
+        "delegation_cost_ratio": null,
+        "r_prog": 0.0,
+        "strategic_drift": 0.0,
+        "cfp": 0.0,
+        "pr_revert_rate": 0.0
+      },
+      {
+        "experiment": "test-002",
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "subtest": "01",
+        "run_number": 1,
+        "score": 0.68,
+        "impl_rate": 0.8441176470588235,
+        "passed": true,
+        "grade": "B",
+        "cost_usd": 0.25480785000000006,
+        "duration_seconds": 289.41335300000003,
+        "agent_duration_seconds": 98.582445,
+        "judge_duration_seconds": 190.830908,
+        "input_tokens": 104,
+        "output_tokens": 5520,
+        "cache_creation_tokens": 73647,
+        "cache_read_tokens": 1350451,
+        "total_tokens": 1429722,
+        "exit_code": 0,
+        "api_calls": 36,
+        "num_turns": null,
+        "num_models": null,
+        "delegation_cost_ratio": null,
+        "r_prog": 0.0,
+        "strategic_drift": 0.0,
+        "cfp": 0.0,
+        "pr_revert_rate": 0.0
+      },
+      {
+        "experiment": "test-002",
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "subtest": "01",
+        "run_number": 2,
+        "score": 0.7949999999999999,
+        "impl_rate": 0.8484848484848485,
+        "passed": true,
+        "grade": "B",
+        "cost_usd": 0.2915214,
+        "duration_seconds": 252.55928,
+        "agent_duration_seconds": 95.23422,
+        "judge_duration_seconds": 157.32506,
+        "input_tokens": 51,
+        "output_tokens": 5324,
+        "cache_creation_tokens": 74374,
+        "cache_read_tokens": 1718829,
+        "total_tokens": 1798578,
+        "exit_code": 0,
+        "api_calls": 28,
+        "num_turns": null,
+        "num_models": null,
+        "delegation_cost_ratio": null,
+        "r_prog": 0.0,
+        "strategic_drift": 0.0,
+        "cfp": 0.0,
+        "pr_revert_rate": 0.0
+      },
+      {
+        "experiment": "test-002",
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "subtest": "01",
+        "run_number": 3,
+        "score": 0.69,
+        "impl_rate": 0.8142857142857143,
+        "passed": true,
+        "grade": "B",
+        "cost_usd": 0.29121859999999994,
+        "duration_seconds": 291.039585,
+        "agent_duration_seconds": 91.979418,
+        "judge_duration_seconds": 199.060167,
+        "input_tokens": 77,
+        "output_tokens": 6614,
+        "cache_creation_tokens": 75432,
+        "cache_read_tokens": 1637816,
+        "total_tokens": 1719939,
+        "exit_code": 0,
+        "api_calls": 35,
+        "num_turns": null,
+        "num_models": null,
+        "delegation_cost_ratio": null,
+        "r_prog": 0.0,
+        "strategic_drift": 0.0,
+        "cfp": 0.0,
+        "pr_revert_rate": 0.0
+      },
+      {
+        "experiment": "test-003",
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "subtest": "01",
+        "run_number": 1,
+        "score": 0.9583333333333334,
+        "impl_rate": 1.0,
+        "passed": true,
+        "grade": "A",
+        "cost_usd": 0.11260935,
+        "duration_seconds": 205.701321,
+        "agent_duration_seconds": 97.195839,
+        "judge_duration_seconds": 108.505482,
+        "input_tokens": 45,
+        "output_tokens": 1702,
+        "cache_creation_tokens": 31019,
+        "cache_read_tokens": 652806,
+        "total_tokens": 685572,
+        "exit_code": 0,
+        "api_calls": 13,
+        "num_turns": null,
+        "num_models": null,
+        "delegation_cost_ratio": null,
+        "r_prog": 0.0,
+        "strategic_drift": 0.0,
+        "cfp": 0.0,
+        "pr_revert_rate": 0.0
+      },
+      {
+        "experiment": "test-003",
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "subtest": "01",
+        "run_number": 2,
+        "score": 0.9166666666666666,
+        "impl_rate": 0.875,
+        "passed": true,
+        "grade": "A",
+        "cost_usd": 0.12003205000000003,
+        "duration_seconds": 144.787002,
+        "agent_duration_seconds": 81.446421,
+        "judge_duration_seconds": 63.340581,
+        "input_tokens": 52,
+        "output_tokens": 1789,
+        "cache_creation_tokens": 31933,
+        "cache_read_tokens": 711188,
+        "total_tokens": 744962,
+        "exit_code": 0,
+        "api_calls": 14,
+        "num_turns": null,
+        "num_models": null,
+        "delegation_cost_ratio": null,
+        "r_prog": 0.0,
+        "strategic_drift": 0.0,
+        "cfp": 0.0,
+        "pr_revert_rate": 0.0
+      },
+      {
+        "experiment": "test-003",
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "subtest": "01",
+        "run_number": 3,
+        "score": 0.625,
+        "impl_rate": 0.875,
+        "passed": true,
+        "grade": "B",
+        "cost_usd": 0.0676266,
+        "duration_seconds": 165.050892,
+        "agent_duration_seconds": 26.431661,
+        "judge_duration_seconds": 138.619231,
+        "input_tokens": 23,
+        "output_tokens": 978,
+        "cache_creation_tokens": 31734,
+        "cache_read_tokens": 230461,
+        "total_tokens": 263196,
+        "exit_code": 0,
+        "api_calls": 5,
+        "num_turns": null,
+        "num_models": null,
+        "delegation_cost_ratio": null,
+        "r_prog": 0.0,
+        "strategic_drift": 0.0,
+        "cfp": 0.0,
+        "pr_revert_rate": 0.0
+      }
+    ],
+    "data-fa6700c101d589234d72b5df7c8210ee": [
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.0,
+        "density": 9.987282037453752e-13,
+        "scaled_density": 3.2792479787006835e-12
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.010101010101010102,
+        "density": 2.3747604640587202e-12,
+        "scaled_density": 7.79734508593917e-12
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.020202020202020204,
+        "density": 5.567989528599552e-12,
+        "scaled_density": 1.82820694745712e-11
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.030303030303030304,
+        "density": 1.2873171853424139e-11,
+        "scaled_density": 4.2268079164579334e-11
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.04040404040404041,
+        "density": 2.934836660613359e-11,
+        "scaled_density": 9.636312613423166e-11
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.05050505050505051,
+        "density": 6.597758056575445e-11,
+        "scaled_density": 2.166323599338061e-10
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.06060606060606061,
+        "density": 1.4626015240788755e-10,
+        "scaled_density": 4.802340690383654e-10
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.07070707070707072,
+        "density": 3.197247073543623e-10,
+        "scaled_density": 1.0497917215120152e-09
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.08080808080808081,
+        "density": 6.892083683927138e-10,
+        "scaled_density": 2.2629631770483267e-09
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.09090909090909091,
+        "density": 1.465051760430837e-09,
+        "scaled_density": 4.8103858547981326e-09
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.10101010101010102,
+        "density": 3.0710557985000174e-09,
+        "scaled_density": 1.008357777615713e-08
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.11111111111111112,
+        "density": 6.3483274867106e-09,
+        "scaled_density": 2.0844249717647094e-08
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.12121212121212122,
+        "density": 1.2941146023767503e-08,
+        "scaled_density": 4.2491267174957344e-08
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.13131313131313133,
+        "density": 2.6015565020537485e-08,
+        "scaled_density": 8.542012600467607e-08
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.14141414141414144,
+        "density": 5.157587663052875e-08,
+        "scaled_density": 1.6934546211483257e-07
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.15151515151515152,
+        "density": 1.0083677947689994e-07,
+        "scaled_density": 3.3108988415292056e-07
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.16161616161616163,
+        "density": 1.9442716302121543e-07,
+        "scaled_density": 6.383867792566896e-07
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.17171717171717174,
+        "density": 3.6971550810897504e-07,
+        "scaled_density": 1.2139327077317123e-06
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.18181818181818182,
+        "density": 6.93360053620976e-07,
+        "scaled_density": 2.27659491923997e-06
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.19191919191919193,
+        "density": 1.2824446094355997e-06,
+        "scaled_density": 4.21080918463724e-06
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.20202020202020204,
+        "density": 2.339461453086642e-06,
+        "scaled_density": 7.681443472320745e-06
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.21212121212121213,
+        "density": 4.209205315994443e-06,
+        "scaled_density": 1.382060501810963e-05
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.22222222222222224,
+        "density": 7.4696696265669975e-06,
+        "scaled_density": 2.4526091215430085e-05
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.23232323232323235,
+        "density": 1.3074665155801397e-05,
+        "scaled_density": 4.292966707414718e-05
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.24242424242424243,
+        "density": 2.2573516608519813e-05,
+        "scaled_density": 7.411842224246156e-05
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.25252525252525254,
+        "density": 3.8443212006520505e-05,
+        "scaled_density": 0.00012622535820494793
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.26262626262626265,
+        "density": 6.458104253678412e-05,
+        "scaled_density": 0.000212046933697213
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.27272727272727276,
+        "density": 0.0001070210843560047,
+        "scaled_density": 0.00035139557813294495
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.2828282828282829,
+        "density": 0.0001749554137766234,
+        "scaled_density": 0.0005744527738760083
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.29292929292929293,
+        "density": 0.00028215963657874277,
+        "scaled_density": 0.0009264496731461674
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.30303030303030304,
+        "density": 0.0004489401835867513,
+        "scaled_density": 0.0014740608947093482
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.31313131313131315,
+        "density": 0.0007047347999667231,
+        "scaled_density": 0.0023139430323929197
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.32323232323232326,
+        "density": 0.0010915034015021358,
+        "scaled_density": 0.0035838682733679373
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.33333333333333337,
+        "density": 0.0016680384054812791,
+        "scaled_density": 0.005476877041277734
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.3434343434343435,
+        "density": 0.002515295180866486,
+        "scaled_density": 0.008258780123320604
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.3535353535353536,
+        "density": 0.003742787377747041,
+        "scaled_density": 0.012289157247343082
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.36363636363636365,
+        "density": 0.005496002073180687,
+        "scaled_density": 0.018045704148360486
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.37373737373737376,
+        "density": 0.007964661237752696,
+        "scaled_density": 0.026151358464684946
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.38383838383838387,
+        "density": 0.011391487818908369,
+        "scaled_density": 0.03740308250478974
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.393939393939394,
+        "density": 0.016080930914168977,
+        "scaled_density": 0.0528005116889222
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.4040404040404041,
+        "density": 0.022407076264917503,
+        "scaled_density": 0.07357192805286594
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.4141414141414142,
+        "density": 0.030819735098100595,
+        "scaled_density": 0.10119425249585066
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.42424242424242425,
+        "density": 0.04184749422829368,
+        "scaled_density": 0.13740305955834087
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.43434343434343436,
+        "density": 0.056096358959237924,
+        "scaled_density": 0.18418812149260963
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.4444444444444445,
+        "density": 0.0742425683323451,
+        "scaled_density": 0.24376981767850414
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.4545454545454546,
+        "density": 0.09701825092091769,
+        "scaled_density": 0.31855203651643976
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.4646464646464647,
+        "density": 0.12518885459422507,
+        "scaled_density": 0.41104806777703595
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.4747474747474748,
+        "density": 0.15952174904825794,
+        "scaled_density": 0.523777511402556
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.48484848484848486,
+        "density": 0.20074606938576137,
+        "scaled_density": 0.6591344269608682
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.494949494949495,
+        "density": 0.24950472066167795,
+        "scaled_density": 0.8192297442264705
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.5050505050505051,
+        "density": 0.3063004451010882,
+        "scaled_density": 1.0057141789989372
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.5151515151515152,
+        "density": 0.37143888303656236,
+        "scaled_density": 1.2195912780280558
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.5252525252525253,
+        "density": 0.44497252618238764,
+        "scaled_density": 1.4610333938591233
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.5353535353535354,
+        "density": 0.5266502405392512,
+        "scaled_density": 1.7292159471355728
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.5454545454545455,
+        "density": 0.6158774947433423,
+        "scaled_density": 2.022186839412863
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.5555555555555556,
+        "density": 0.7116924500056777,
+        "scaled_density": 2.336787946295607
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.5656565656565657,
+        "density": 0.8127625642453893,
+        "scaled_density": 2.6686439673679025
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.5757575757575758,
+        "density": 0.9174053004665856,
+        "scaled_density": 3.0122304205712935
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.5858585858585859,
+        "density": 1.0236349374337357,
+        "scaled_density": 3.361027341491579
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.595959595959596,
+        "density": 1.1292354605519472,
+        "scaled_density": 3.707758615011733
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.6060606060606061,
+        "density": 1.2318572328471853,
+        "scaled_density": 4.044709387111523
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.6161616161616162,
+        "density": 1.329132835530302,
+        "scaled_density": 4.364106418535328
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.6262626262626263,
+        "density": 1.4188053807936742,
+        "scaled_density": 4.658539390085643
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.6363636363636365,
+        "density": 1.498860989559569,
+        "scaled_density": 4.9213958832183256
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.6464646464646465,
+        "density": 1.5676562072692848,
+        "scaled_density": 5.1472797400803225
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.6565656565656566,
+        "density": 1.6240310395068016,
+        "scaled_density": 5.33238220736941
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.6666666666666667,
+        "density": 1.6673990621318462,
+        "scaled_density": 5.4747778060919625
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.6767676767676768,
+        "density": 1.697807619262433,
+        "scaled_density": 5.574621987053036
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.686868686868687,
+        "density": 1.7159632812512116,
+        "scaled_density": 5.634234720182433
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.696969696969697,
+        "density": 1.7232202278128823,
+        "scaled_density": 5.658062351418494
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.7070707070707072,
+        "density": 1.7215317462847457,
+        "scaled_density": 5.652518350941235
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.7171717171717172,
+        "density": 1.713367306226106,
+        "scaled_density": 5.625711033936354
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.7272727272727273,
+        "density": 1.7015994734965796,
+        "scaled_density": 5.587072251585691
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.7373737373737375,
+        "density": 1.6893661541318339,
+        "scaled_density": 5.546905079326811
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.7474747474747475,
+        "density": 1.6799143335729827,
+        "scaled_density": 5.5158707465159225
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.7575757575757577,
+        "density": 1.6764317406010545,
+        "scaled_density": 5.504435917779731
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.7676767676767677,
+        "density": 1.6818729364100236,
+        "scaled_density": 5.522301669734429
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.7777777777777778,
+        "density": 1.6987864429597401,
+        "scaled_density": 5.577835880101076
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.787878787878788,
+        "density": 1.729149862074204,
+        "scaled_density": 5.677531853824607
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.797979797979798,
+        "density": 1.7742205606482728,
+        "scaled_density": 5.82551805932414
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.8080808080808082,
+        "density": 1.8344103130862905,
+        "scaled_density": 6.023146526489351
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.8181818181818182,
+        "density": 1.9091930446107106,
+        "scaled_density": 6.268689928862007
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.8282828282828284,
+        "density": 1.9970551323567296,
+        "scaled_density": 6.557178401066014
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.8383838383838385,
+        "density": 2.095497175802604,
+        "scaled_density": 6.880405351880502
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.8484848484848485,
+        "density": 2.2010943827491345,
+        "scaled_density": 7.2271257370035515
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.8585858585858587,
+        "density": 2.309619532878293,
+        "scaled_density": 7.583459800530171
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.8686868686868687,
+        "density": 2.4162279246168095,
+        "scaled_density": 7.933500333890526
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.8787878787878789,
+        "density": 2.515698115300701,
+        "scaled_density": 8.260103127841747
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.888888888888889,
+        "density": 2.6027162318664057,
+        "scaled_density": 8.545820484964844
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.8989898989898991,
+        "density": 2.6721859563020898,
+        "scaled_density": 8.773919033280889
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.9090909090909092,
+        "density": 2.7195418444039245,
+        "scaled_density": 8.929408484520126
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.9191919191919192,
+        "density": 2.7410412058162974,
+        "scaled_density": 9.0
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.9292929292929294,
+        "density": 2.7340099177289816,
+        "scaled_density": 8.97691330117491
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.9393939393939394,
+        "density": 2.697020479528293,
+        "scaled_density": 8.855461298519934
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.9494949494949496,
+        "density": 2.629986152606854,
+        "scaled_density": 8.63535919242508
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.9595959595959597,
+        "density": 2.5341625860198316,
+        "scaled_density": 8.320729810913695
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.9696969696969697,
+        "density": 2.412057008632617,
+        "scaled_density": 7.9198054489766925
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.9797979797979799,
+        "density": 2.26725379802702,
+        "scaled_density": 7.444355137363349
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 0.98989898989899,
+        "density": 2.104172930993899,
+        "scaled_density": 6.908891533173936
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "score": 1.0,
+        "density": 1.927783551222279,
+        "scaled_density": 6.329730441185968
+      }
+    ]
+  }
+}

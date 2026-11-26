@@ -1,0 +1,96 @@
+{
+  "config": {
+    "font": "serif",
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 13,
+      "gridColor": "#e0e0e0",
+      "domainColor": "#333333"
+    },
+    "legend": {
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "title": {
+      "fontSize": 14,
+      "anchor": "start",
+      "fontWeight": "normal"
+    },
+    "view": {
+      "stroke": null,
+      "continuousWidth": 400,
+      "continuousHeight": 300
+    },
+    "mark": {
+      "tooltip": true
+    }
+  },
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.1.0.json",
+  "title": "Cost-of-Pass by Tier",
+  "width": 500,
+  "height": 350,
+  "data": {
+    "values": [
+      {"tier": "T0", "cop": 0.1171, "mean_cost": 0.1095, "pass_rate": 0.935},
+      {"tier": "T1", "cop": 0.1171, "mean_cost": 0.1132, "pass_rate": 0.967},
+      {"tier": "T2", "cop": 0.1128, "mean_cost": 0.1103, "pass_rate": 0.978},
+      {"tier": "T3", "cop": 0.1168, "mean_cost": 0.1139, "pass_rate": 0.976},
+      {"tier": "T4", "cop": 0.1215, "mean_cost": 0.1186, "pass_rate": 0.976},
+      {"tier": "T5", "cop": 0.1240, "mean_cost": 0.1194, "pass_rate": 0.963},
+      {"tier": "T6", "cop": 0.1618, "mean_cost": 0.1618, "pass_rate": 1.000}
+    ]
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "color": "#4c78a8",
+        "cornerRadiusTopLeft": 2,
+        "cornerRadiusTopRight": 2
+      },
+      "encoding": {
+        "x": {
+          "field": "tier",
+          "type": "nominal",
+          "sort": ["T0", "T1", "T2", "T3", "T4", "T5", "T6"],
+          "title": "Tier",
+          "axis": {
+            "labelAngle": 0
+          }
+        },
+        "y": {
+          "field": "cop",
+          "type": "quantitative",
+          "title": "Cost-of-Pass (USD)",
+          "scale": {
+            "zero": true
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "dy": -8,
+        "fontSize": 10,
+        "fontWeight": "normal"
+      },
+      "encoding": {
+        "x": {
+          "field": "tier",
+          "type": "nominal",
+          "sort": ["T0", "T1", "T2", "T3", "T4", "T5", "T6"]
+        },
+        "y": {
+          "field": "cop",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "cop",
+          "type": "quantitative",
+          "format": "$.3f"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1089 @@
+{
+  "config": {
+    "font": "serif",
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 13,
+      "gridColor": "#e0e0e0",
+      "domainColor": "#333333"
+    },
+    "legend": {
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "title": {
+      "fontSize": 14,
+      "anchor": "start",
+      "fontWeight": "normal"
+    },
+    "view": {
+      "stroke": null,
+      "continuousWidth": 400,
+      "continuousHeight": 300,
+      "strokeWidth": 0
+    },
+    "mark": {
+      "tooltip": true
+    }
+  },
+  "layer": [
+    {
+      "data": {
+        "name": "data-c2ca02f07a2d2eac622da8ac35835828"
+      },
+      "mark": {
+        "type": "line",
+        "color": "red",
+        "strokeDash": [
+          5,
+          5
+        ],
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "x": {
+          "field": "theoretical_quantile",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "observed_quantile",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "data": {
+        "name": "data-7bf451023535c9dd994e0a30e638efd9"
+      },
+      "mark": {
+        "type": "circle",
+        "opacity": 0.7,
+        "size": 60
+      },
+      "encoding": {
+        "color": {
+          "field": "agent_model",
+          "scale": {
+            "domain": [
+              "claude-haiku-4-5"
+            ],
+            "range": [
+              "#E45756"
+            ]
+          },
+          "title": "Model",
+          "type": "nominal"
+        },
+        "tooltip": [
+          {
+            "field": "agent_model",
+            "title": "Model",
+            "type": "nominal"
+          },
+          {
+            "field": "tier",
+            "title": "Tier",
+            "type": "ordinal"
+          },
+          {
+            "field": "theoretical_quantile",
+            "format": ".2f",
+            "title": "Theoretical Q",
+            "type": "quantitative"
+          },
+          {
+            "field": "observed_quantile",
+            "format": ".2f",
+            "title": "Observed Q",
+            "type": "quantitative"
+          },
+          {
+            "field": "original_score",
+            "format": ".3f",
+            "title": "Original Score",
+            "type": "quantitative"
+          }
+        ],
+        "x": {
+          "field": "theoretical_quantile",
+          "scale": {
+            "zero": false
+          },
+          "title": "Theoretical Quantiles (Normal)",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "observed_quantile",
+          "scale": {
+            "zero": false
+          },
+          "title": "Observed Quantiles (Standardized Score)",
+          "type": "quantitative"
+        }
+      }
+    }
+  ],
+  "height": 350,
+  "title": "Q-Q Plots - T2 (Normal Distribution Assessment)",
+  "width": 400,
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.1.0.json",
+  "datasets": {
+    "data-c2ca02f07a2d2eac622da8ac35835828": [
+      {
+        "theoretical_quantile": -3.8646484672858175,
+        "observed_quantile": -3.8646484672858175
+      },
+      {
+        "theoretical_quantile": 2.3263478740408408,
+        "observed_quantile": 2.3263478740408408
+      }
+    ],
+    "data-7bf451023535c9dd994e0a30e638efd9": [
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -2.3263478740408408,
+        "observed_quantile": -3.8646484672858175,
+        "original_score": 0.24333333333333332
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -2.1126951851716766,
+        "observed_quantile": -2.3776222090667556,
+        "original_score": 0.4583333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -1.9663886687209111,
+        "observed_quantile": -1.8588921189903385,
+        "original_score": 0.5333333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -1.8530122908148516,
+        "observed_quantile": -1.8127827776502121,
+        "original_score": 0.54
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -1.7594125449217037,
+        "observed_quantile": -1.8012554423151812,
+        "original_score": 0.5416666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -1.6790909056862202,
+        "observed_quantile": -1.8012554423151812,
+        "original_score": 0.5416666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -1.608337901361476,
+        "observed_quantile": -1.7251750291039734,
+        "original_score": 0.5526666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -1.5448272269247039,
+        "observed_quantile": -1.6836766218978598,
+        "original_score": 0.5586666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -1.486999566754048,
+        "observed_quantile": -1.681371154830853,
+        "original_score": 0.559
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -1.43375640011987,
+        "observed_quantile": -1.6675383524288152,
+        "original_score": 0.561
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -1.3842933261985628,
+        "observed_quantile": -1.536126729609457,
+        "original_score": 0.58
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -1.3380028050729935,
+        "observed_quantile": -1.5130720589393933,
+        "original_score": 0.5833333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -1.2944142008369033,
+        "observed_quantile": -1.5130720589393933,
+        "original_score": 0.5833333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -1.253155135800841,
+        "observed_quantile": -1.5130720589393933,
+        "original_score": 0.5833333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -1.2139256438785866,
+        "observed_quantile": -1.2248886755636066,
+        "original_score": 0.625
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -1.176480337619887,
+        "observed_quantile": -1.2248886755636066,
+        "original_score": 0.625
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -1.140615772500905,
+        "observed_quantile": -1.2248886755636066,
+        "original_score": 0.625
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -1.1061612853105838,
+        "observed_quantile": -1.2248886755636066,
+        "original_score": 0.625
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -1.072972216492922,
+        "observed_quantile": -1.2248886755636066,
+        "original_score": 0.625
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -1.040924806411503,
+        "observed_quantile": -1.2248886755636066,
+        "original_score": 0.625
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -1.0099122910947507,
+        "observed_quantile": -1.2248886755636066,
+        "original_score": 0.625
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.9798418731769507,
+        "observed_quantile": -1.2248886755636066,
+        "original_score": 0.625
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.950632341856123,
+        "observed_quantile": -1.2133613402285754,
+        "original_score": 0.6266666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.9222121812251184,
+        "observed_quantile": -0.9828146335279451,
+        "original_score": 0.66
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.8945180509921249,
+        "observed_quantile": -0.9597599628578822,
+        "original_score": 0.6633333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.8674935545948336,
+        "observed_quantile": -0.9367052921878195,
+        "original_score": 0.6666666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.8410882315698474,
+        "observed_quantile": -0.9367052921878195,
+        "original_score": 0.6666666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.8152567266886102,
+        "observed_quantile": -0.9136506215177568,
+        "original_score": 0.6699999999999999
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.789958099731203,
+        "observed_quantile": -0.8813740825796683,
+        "original_score": 0.6746666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.765155248120505,
+        "observed_quantile": -0.8767631484456563,
+        "original_score": 0.6753333333333332
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.7408144208505202,
+        "observed_quantile": -0.844486609507567,
+        "original_score": 0.68
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.7169048068126698,
+        "observed_quantile": -0.8214319388375051,
+        "original_score": 0.6833333333333332
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.6933981841704502,
+        "observed_quantile": -0.7983772681674416,
+        "original_score": 0.6866666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.6702686201516346,
+        "observed_quantile": -0.7753225974973781,
+        "original_score": 0.6900000000000001
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.6474922127296632,
+        "observed_quantile": -0.706158585487189,
+        "original_score": 0.7000000000000001
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.6250468673050815,
+        "observed_quantile": -0.6623547112140704,
+        "original_score": 0.7063333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.6029121027857499,
+        "observed_quantile": -0.6485219088120319,
+        "original_score": 0.7083333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.5810688824836918,
+        "observed_quantile": -0.6439109746780197,
+        "original_score": 0.709
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.5594994660584245,
+        "observed_quantile": -0.6139399028069373,
+        "original_score": 0.7133333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.538187279387674,
+        "observed_quantile": -0.5908852321368746,
+        "original_score": 0.7166666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.517116799771584,
+        "observed_quantile": -0.5678305614668111,
+        "original_score": 0.7200000000000001
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.49627345430260283,
+        "observed_quantile": -0.5678305614668111,
+        "original_score": 0.7200000000000001
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.4756435295807925,
+        "observed_quantile": -0.5217212201266864,
+        "original_score": 0.7266666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.45521409123921475,
+        "observed_quantile": -0.491750148255604,
+        "original_score": 0.731
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.4349729119787944,
+        "observed_quantile": -0.47100094465254727,
+        "original_score": 0.734
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.41490840700629317,
+        "observed_quantile": -0.4617790763845223,
+        "original_score": 0.7353333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.3950095759304944,
+        "observed_quantile": -0.45255720811649663,
+        "original_score": 0.7366666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.37526595030642773,
+        "observed_quantile": -0.44102987278146566,
+        "original_score": 0.7383333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.35566754613035256,
+        "observed_quantile": -0.42950253744643463,
+        "original_score": 0.7399999999999999
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.33620482068311697,
+        "observed_quantile": -0.39030959730732656,
+        "original_score": 0.7456666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.3168686331995841,
+        "observed_quantile": -0.39030959730732656,
+        "original_score": 0.7456666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.2976502089095706,
+        "observed_quantile": -0.3833931961063076,
+        "original_score": 0.7466666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.278541106053247,
+        "observed_quantile": -0.3833931961063076,
+        "original_score": 0.7466666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.2595331855228812,
+        "observed_quantile": -0.36264399250325097,
+        "original_score": 0.7496666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.24061858282452891,
+        "observed_quantile": -0.3603385254362449,
+        "original_score": 0.75
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.2217896820889337,
+        "observed_quantile": -0.29117451342605516,
+        "original_score": 0.7600000000000001
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.2030390918913958,
+        "observed_quantile": -0.2773417110240181,
+        "original_score": 0.762
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.18435962266651026,
+        "observed_quantile": -0.27503624395701204,
+        "original_score": 0.7623333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.16574426552605176,
+        "observed_quantile": -0.24506517208593043,
+        "original_score": 0.7666666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.14718617230746917,
+        "observed_quantile": -0.17590116007574066,
+        "original_score": 0.7766666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.12867863669684418,
+        "observed_quantile": -0.07215514206045795,
+        "original_score": 0.7916666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.11021507628416993,
+        "observed_quantile": 0.003925271150749932,
+        "original_score": 0.8026666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.09178901542067897,
+        "observed_quantile": 0.07770021729495177,
+        "original_score": 0.8133333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.07339406875798953,
+        "observed_quantile": 0.21602824131532974,
+        "original_score": 0.8333333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.055023925357207557,
+        "observed_quantile": 0.35435626533570774,
+        "original_score": 0.8533333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.03667233326303174,
+        "observed_quantile": 0.3774109360057697,
+        "original_score": 0.8566666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": -0.01833308444345694,
+        "observed_quantile": 0.48346242108806,
+        "original_score": 0.872
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.0,
+        "observed_quantile": 0.48346242108806,
+        "original_score": 0.872
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.018333084443456802,
+        "observed_quantile": 0.49937014385040324,
+        "original_score": 0.8743
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.0366723332630316,
+        "observed_quantile": 0.5042116246911167,
+        "original_score": 0.875
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.055023925357207557,
+        "observed_quantile": 0.5042116246911167,
+        "original_score": 0.875
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.07339406875798939,
+        "observed_quantile": 0.5042116246911167,
+        "original_score": 0.875
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.09178901542067883,
+        "observed_quantile": 0.5042116246911167,
+        "original_score": 0.875
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.11021507628416966,
+        "observed_quantile": 0.5074392785849251,
+        "original_score": 0.8754666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.12867863669684418,
+        "observed_quantile": 0.5074392785849251,
+        "original_score": 0.8754666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.14718617230746903,
+        "observed_quantile": 0.5609261145394715,
+        "original_score": 0.8832
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.16574426552605162,
+        "observed_quantile": 0.5849029720363375,
+        "original_score": 0.8866666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.18435962266650996,
+        "observed_quantile": 0.6079576427064002,
+        "original_score": 0.89
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.2030390918913958,
+        "observed_quantile": 0.6079576427064002,
+        "original_score": 0.89
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.22178968208893357,
+        "observed_quantile": 0.6162573241476227,
+        "original_score": 0.8912
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.24061858282452878,
+        "observed_quantile": 0.6310123133764621,
+        "original_score": 0.8933333333333332
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.2595331855228812,
+        "observed_quantile": 0.6448451157785007,
+        "original_score": 0.8953333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.278541106053247,
+        "observed_quantile": 0.6457673026053031,
+        "original_score": 0.8954666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.29765020890957045,
+        "observed_quantile": 0.6771216547165891,
+        "original_score": 0.9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.31686863319958386,
+        "observed_quantile": 0.6934904708923336,
+        "original_score": 0.9023666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.33620482068311697,
+        "observed_quantile": 0.7001763253866519,
+        "original_score": 0.9033333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.35566754613035256,
+        "observed_quantile": 0.7017901523335569,
+        "original_score": 0.9035666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.3752659503064276,
+        "observed_quantile": 0.7149313146154929,
+        "original_score": 0.9054666666666668
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.3950095759304941,
+        "observed_quantile": 0.7200033421629062,
+        "original_score": 0.9062
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.41490840700629317,
+        "observed_quantile": 0.7232309960567154,
+        "original_score": 0.9066666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.43497291197879423,
+        "observed_quantile": 0.731530677497938,
+        "original_score": 0.9078666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.4552140912392145,
+        "observed_quantile": 0.7462856667267782,
+        "original_score": 0.91
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.4756435295807922,
+        "observed_quantile": 0.7462856667267782,
+        "original_score": 0.91
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.49627345430260283,
+        "observed_quantile": 0.7776400188380634,
+        "original_score": 0.9145333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.5171167997715838,
+        "observed_quantile": 0.7923950080669037,
+        "original_score": 0.9166666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.5381872793876739,
+        "observed_quantile": 0.7923950080669037,
+        "original_score": 0.9166666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.5594994660584245,
+        "observed_quantile": 0.7923950080669037,
+        "original_score": 0.9166666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.5810688824836918,
+        "observed_quantile": 0.7923950080669037,
+        "original_score": 0.9166666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.6029121027857498,
+        "observed_quantile": 0.7923950080669037,
+        "original_score": 0.9166666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.6250468673050813,
+        "observed_quantile": 0.7923950080669037,
+        "original_score": 0.9166666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.6474922127296632,
+        "observed_quantile": 0.81302893831661,
+        "original_score": 0.91965
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.6702686201516344,
+        "observed_quantile": 0.8154496787369672,
+        "original_score": 0.92
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.69339818417045,
+        "observed_quantile": 0.8385043494070299,
+        "original_score": 0.9233333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.7169048068126693,
+        "observed_quantile": 0.8417320033008383,
+        "original_score": 0.9238
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.7408144208505202,
+        "observed_quantile": 0.8583313661832842,
+        "original_score": 0.9262
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.765155248120505,
+        "observed_quantile": 0.8615590200770934,
+        "original_score": 0.9266666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.7899580997312028,
+        "observed_quantile": 0.8846136907471553,
+        "original_score": 0.9299999999999999
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.8152567266886097,
+        "observed_quantile": 0.8977548530290921,
+        "original_score": 0.9319000000000001
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.8410882315698474,
+        "observed_quantile": 0.9076683614172181,
+        "original_score": 0.9333333333333332
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.8674935545948336,
+        "observed_quantile": 0.9076683614172181,
+        "original_score": 0.9333333333333332
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.8945180509921244,
+        "observed_quantile": 0.9307230320872816,
+        "original_score": 0.9366666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.9222121812251179,
+        "observed_quantile": 0.9364866997547975,
+        "original_score": 0.9375
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.950632341856123,
+        "observed_quantile": 0.9537777027573443,
+        "original_score": 0.94
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 0.9798418731769507,
+        "observed_quantile": 0.9736047195335986,
+        "original_score": 0.9428666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 1.0099122910947502,
+        "observed_quantile": 0.9768323734274078,
+        "original_score": 0.9433333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 1.040924806411503,
+        "observed_quantile": 0.9966593902036621,
+        "original_score": 0.9462
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 1.072972216492922,
+        "observed_quantile": 0.9998870440974706,
+        "original_score": 0.9466666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 1.1061612853105838,
+        "observed_quantile": 1.0805783914426914,
+        "original_score": 0.9583333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 1.1406157725009047,
+        "observed_quantile": 1.0805783914426914,
+        "original_score": 0.9583333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 1.176480337619887,
+        "observed_quantile": 1.0805783914426914,
+        "original_score": 0.9583333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 1.2139256438785866,
+        "observed_quantile": 1.0805783914426914,
+        "original_score": 0.9583333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 1.2531551358008404,
+        "observed_quantile": 1.0805783914426914,
+        "original_score": 0.9583333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 1.2944142008369028,
+        "observed_quantile": 1.0805783914426914,
+        "original_score": 0.9583333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 1.3380028050729926,
+        "observed_quantile": 1.0805783914426914,
+        "original_score": 0.9583333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 1.3842933261985624,
+        "observed_quantile": 1.0805783914426914,
+        "original_score": 0.9583333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 1.4337564001198693,
+        "observed_quantile": 1.0805783914426914,
+        "original_score": 0.9583333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 1.4869995667540474,
+        "observed_quantile": 1.0805783914426914,
+        "original_score": 0.9583333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 1.5448272269247039,
+        "observed_quantile": 1.0805783914426914,
+        "original_score": 0.9583333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 1.608337901361476,
+        "observed_quantile": 1.0805783914426914,
+        "original_score": 0.9583333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 1.6790909056862193,
+        "observed_quantile": 1.0805783914426914,
+        "original_score": 0.9583333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 1.7594125449217037,
+        "observed_quantile": 1.0805783914426914,
+        "original_score": 0.9583333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 1.8530122908148512,
+        "observed_quantile": 1.2246700831305843,
+        "original_score": 0.9791666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 1.9663886687209098,
+        "observed_quantile": 1.3687617748184784,
+        "original_score": 1.0
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 2.1126951851716744,
+        "observed_quantile": 1.3687617748184784,
+        "original_score": 1.0
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "theoretical_quantile": 2.3263478740408408,
+        "observed_quantile": 1.3687617748184784,
+        "original_score": 1.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "config": {
+    "font": "serif",
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 13,
+      "gridColor": "#e0e0e0",
+      "domainColor": "#333333"
+    },
+    "legend": {
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "title": {
+      "fontSize": 14,
+      "anchor": "start",
+      "fontWeight": "normal"
+    },
+    "view": {
+      "stroke": null,
+      "continuousWidth": 400,
+      "continuousHeight": 300
+    },
+    "mark": {
+      "tooltip": true
+    }
+  },
+  "data": {
+    "name": "data-40be708299840b2688016c62004b3e5a"
+  },
+  "facet": {
+    "column": {
+      "field": "agent_model",
+      "title": null,
+      "type": "nominal"
+    }
+  },
+  "spec": {
+    "mark": {
+      "type": "bar"
+    },
+    "encoding": {
+      "color": {
+        "field": "token_type_label",
+        "scale": {
+          "domain": [
+            "Input (Fresh)",
+            "Input (Cached)",
+            "Output",
+            "Cache Creation"
+          ],
+          "range": [
+            "#4C78A8",
+            "#72B7B2",
+            "#E45756",
+            "#F58518"
+          ]
+        },
+        "title": "Token Type",
+        "type": "nominal"
+      },
+      "order": {
+        "field": "token_type_order",
+        "type": "quantitative"
+      },
+      "tooltip": [
+        {
+          "field": "tier",
+          "title": "Tier",
+          "type": "ordinal"
+        },
+        {
+          "field": "token_type_label",
+          "title": "Token Type",
+          "type": "nominal"
+        },
+        {
+          "field": "tokens",
+          "format": ",d",
+          "title": "Mean Tokens",
+          "type": "quantitative"
+        }
+      ],
+      "x": {
+        "field": "tier",
+        "sort": [
+          "T0",
+          "T1",
+          "T2",
+          "T3",
+          "T4",
+          "T5",
+          "T6"
+        ],
+        "title": "Tier",
+        "type": "ordinal"
+      },
+      "y": {
+        "field": "tokens",
+        "stack": "normalize",
+        "title": "Token Distribution (%)",
+        "type": "quantitative"
+      }
+    }
+  },
+  "title": "Token Distribution by Tier",
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.1.0.json",
+  "datasets": {
+    "data-40be708299840b2688016c62004b3e5a": [
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "token_type": "input_tokens",
+        "tokens": 67.41203703703704,
+        "token_type_label": "Input (Fresh)",
+        "token_type_order": 0
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "token_type": "input_tokens",
+        "tokens": 41.955555555555556,
+        "token_type_label": "Input (Fresh)",
+        "token_type_order": 0
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "token_type": "input_tokens",
+        "tokens": 43.11851851851852,
+        "token_type_label": "Input (Fresh)",
+        "token_type_order": 0
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "token_type": "input_tokens",
+        "tokens": 58.80487804878049,
+        "token_type_label": "Input (Fresh)",
+        "token_type_order": 0
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "token_type": "input_tokens",
+        "tokens": 40.43650793650794,
+        "token_type_label": "Input (Fresh)",
+        "token_type_order": 0
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "token_type": "input_tokens",
+        "tokens": 48.46666666666667,
+        "token_type_label": "Input (Fresh)",
+        "token_type_order": 0
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "token_type": "input_tokens",
+        "tokens": 45.666666666666664,
+        "token_type_label": "Input (Fresh)",
+        "token_type_order": 0
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "token_type": "output_tokens",
+        "tokens": 2408.9768518518517,
+        "token_type_label": "Output",
+        "token_type_order": 2
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "token_type": "output_tokens",
+        "tokens": 2601.088888888889,
+        "token_type_label": "Output",
+        "token_type_order": 2
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "token_type": "output_tokens",
+        "tokens": 2659.437037037037,
+        "token_type_label": "Output",
+        "token_type_order": 2
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "token_type": "output_tokens",
+        "tokens": 2632.6124661246613,
+        "token_type_label": "Output",
+        "token_type_order": 2
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "token_type": "output_tokens",
+        "tokens": 2592.5476190476193,
+        "token_type_label": "Output",
+        "token_type_order": 2
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "token_type": "output_tokens",
+        "tokens": 2573.911111111111,
+        "token_type_label": "Output",
+        "token_type_order": 2
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "token_type": "output_tokens",
+        "tokens": 2675.3333333333335,
+        "token_type_label": "Output",
+        "token_type_order": 2
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "token_type": "cache_creation_tokens",
+        "tokens": 24501.24537037037,
+        "token_type_label": "Cache Creation",
+        "token_type_order": 3
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "token_type": "cache_creation_tokens",
+        "tokens": 24673.855555555554,
+        "token_type_label": "Cache Creation",
+        "token_type_order": 3
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "token_type": "cache_creation_tokens",
+        "tokens": 23350.133333333335,
+        "token_type_label": "Cache Creation",
+        "token_type_order": 3
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "token_type": "cache_creation_tokens",
+        "tokens": 24842.655826558264,
+        "token_type_label": "Cache Creation",
+        "token_type_order": 3
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "token_type": "cache_creation_tokens",
+        "tokens": 25327.29365079365,
+        "token_type_label": "Cache Creation",
+        "token_type_order": 3
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "token_type": "cache_creation_tokens",
+        "tokens": 28822.074074074073,
+        "token_type_label": "Cache Creation",
+        "token_type_order": 3
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "token_type": "cache_creation_tokens",
+        "tokens": 56977.77777777778,
+        "token_type_label": "Cache Creation",
+        "token_type_order": 3
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "token_type": "cache_read_tokens",
+        "tokens": 593587.6851851852,
+        "token_type_label": "Input (Cached)",
+        "token_type_order": 1
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "token_type": "cache_read_tokens",
+        "tokens": 644805.9,
+        "token_type_label": "Input (Cached)",
+        "token_type_order": 1
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "token_type": "cache_read_tokens",
+        "tokens": 638340.4222222222,
+        "token_type_label": "Input (Cached)",
+        "token_type_order": 1
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "token_type": "cache_read_tokens",
+        "tokens": 636376.9810298103,
+        "token_type_label": "Input (Cached)",
+        "token_type_order": 1
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "token_type": "cache_read_tokens",
+        "tokens": 657388.3888888889,
+        "token_type_label": "Input (Cached)",
+        "token_type_order": 1
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "token_type": "cache_read_tokens",
+        "tokens": 664571.4592592593,
+        "token_type_label": "Input (Cached)",
+        "token_type_order": 1
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "token_type": "cache_read_tokens",
+        "tokens": 771638.7777777778,
+        "token_type_label": "Input (Cached)",
+        "token_type_order": 1
+      }
+    ]
+  }
+}

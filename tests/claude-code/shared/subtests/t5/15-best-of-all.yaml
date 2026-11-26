@@ -1,0 +1,5 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+name: "Best of All"
+description: "Best configuration from each category combined"
+extends_previous: true
+inherit_best_from: ["T0", "T1", "T2", "T3", "T4"]

@@ -1,0 +1,187 @@
+{
+  "config": {
+    "font": "serif",
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 13,
+      "gridColor": "#e0e0e0",
+      "domainColor": "#333333"
+    },
+    "legend": {
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "title": {
+      "fontSize": 14,
+      "anchor": "start",
+      "fontWeight": "normal"
+    },
+    "view": {
+      "stroke": null,
+      "continuousWidth": 400,
+      "continuousHeight": 300
+    },
+    "mark": {
+      "tooltip": true
+    }
+  },
+  "data": {
+    "name": "data-97f4f203f116f291fbf79a86e061db47"
+  },
+  "facet": {
+    "column": {
+      "field": "agent_model",
+      "title": null,
+      "type": "nominal"
+    }
+  },
+  "spec": {
+    "mark": {
+      "type": "bar"
+    },
+    "encoding": {
+      "color": {
+        "field": "tier",
+        "scale": {
+          "domain": [
+            "T0",
+            "T1",
+            "T2",
+            "T3",
+            "T4",
+            "T5",
+            "T6"
+          ],
+          "range": [
+            "#66c2a5",
+            "#fc8d62",
+            "#8da0cb",
+            "#e78ac3",
+            "#a6d854",
+            "#ffd92f",
+            "#e5c494"
+          ]
+        },
+        "sort": [
+          "T0",
+          "T1",
+          "T2",
+          "T3",
+          "T4",
+          "T5",
+          "T6"
+        ],
+        "title": "Tier",
+        "type": "nominal"
+      },
+      "tooltip": [
+        {
+          "field": "tier",
+          "title": "Tier",
+          "type": "ordinal"
+        },
+        {
+          "field": "failure_rate",
+          "format": ".2%",
+          "title": "Failure Rate",
+          "type": "quantitative"
+        },
+        {
+          "field": "n_subtests",
+          "title": "Subtests",
+          "type": "quantitative"
+        },
+        {
+          "field": "n_runs",
+          "title": "Runs",
+          "type": "quantitative"
+        }
+      ],
+      "x": {
+        "field": "failure_rate",
+        "scale": {
+          "domain": [
+            0,
+            1
+          ]
+        },
+        "title": "Failure Rate",
+        "type": "quantitative"
+      },
+      "y": {
+        "field": "tier",
+        "sort": [
+          "T0",
+          "T1",
+          "T2",
+          "T3",
+          "T4",
+          "T5",
+          "T6"
+        ],
+        "title": "Tier",
+        "type": "nominal"
+      }
+    }
+  },
+  "resolve": {
+    "scale": {
+      "y": "independent"
+    }
+  },
+  "title": "Aggregate Failure Rate by Tier (Summary)",
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.1.0.json",
+  "datasets": {
+    "data-97f4f203f116f291fbf79a86e061db47": [
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "failure_rate": 0.06481481481481477,
+        "n_runs": 216,
+        "n_subtests": 24
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "failure_rate": 0.033333333333333326,
+        "n_runs": 90,
+        "n_subtests": 10
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "failure_rate": 0.022222222222222254,
+        "n_runs": 135,
+        "n_subtests": 15
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "failure_rate": 0.024390243902439046,
+        "n_runs": 369,
+        "n_subtests": 41
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "failure_rate": 0.023809523809523836,
+        "n_runs": 126,
+        "n_subtests": 14
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "failure_rate": 0.03703703703703709,
+        "n_runs": 135,
+        "n_subtests": 15
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "failure_rate": 0.0,
+        "n_runs": 9,
+        "n_subtests": 1
+      }
+    ]
+  }
+}

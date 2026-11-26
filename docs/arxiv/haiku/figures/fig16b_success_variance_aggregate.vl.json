@@ -1,0 +1,230 @@
+{
+  "config": {
+    "font": "serif",
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 13,
+      "gridColor": "#e0e0e0",
+      "domainColor": "#333333"
+    },
+    "legend": {
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "title": {
+      "fontSize": 14,
+      "anchor": "start",
+      "fontWeight": "normal"
+    },
+    "view": {
+      "stroke": null,
+      "continuousWidth": 400,
+      "continuousHeight": 300
+    },
+    "mark": {
+      "tooltip": true
+    }
+  },
+  "vconcat": [
+    {
+      "mark": {
+        "type": "bar"
+      },
+      "encoding": {
+        "color": {
+          "field": "agent_model",
+          "scale": {
+            "domain": [
+              "claude-haiku-4-5"
+            ],
+            "range": [
+              "#E45756"
+            ]
+          },
+          "title": "Agent Model",
+          "type": "nominal"
+        },
+        "tooltip": [
+          {
+            "field": "agent_model",
+            "title": "Model",
+            "type": "nominal"
+          },
+          {
+            "field": "tier",
+            "title": "Tier",
+            "type": "ordinal"
+          },
+          {
+            "field": "pass_variance",
+            "format": ".3f",
+            "title": "Pass Variance",
+            "type": "quantitative"
+          },
+          {
+            "field": "n_runs",
+            "title": "Total Runs",
+            "type": "quantitative"
+          }
+        ],
+        "x": {
+          "field": "tier",
+          "sort": [
+            "T0",
+            "T1",
+            "T2",
+            "T3",
+            "T4",
+            "T5",
+            "T6"
+          ],
+          "title": "Tier",
+          "type": "ordinal"
+        },
+        "y": {
+          "field": "pass_variance",
+          "scale": {
+            "domain": [
+              0,
+              0.25
+            ]
+          },
+          "title": "Pass Variance",
+          "type": "quantitative"
+        }
+      },
+      "height": 300,
+      "title": "Panel A: Pass/Fail Variance (Aggregated)",
+      "width": 400
+    },
+    {
+      "mark": {
+        "type": "bar"
+      },
+      "encoding": {
+        "color": {
+          "field": "agent_model",
+          "scale": {
+            "domain": [
+              "claude-haiku-4-5"
+            ],
+            "range": [
+              "#E45756"
+            ]
+          },
+          "title": "Agent Model",
+          "type": "nominal"
+        },
+        "tooltip": [
+          {
+            "field": "agent_model",
+            "title": "Model",
+            "type": "nominal"
+          },
+          {
+            "field": "tier",
+            "title": "Tier",
+            "type": "ordinal"
+          },
+          {
+            "field": "score_std",
+            "format": ".3f",
+            "title": "Score Std Dev",
+            "type": "quantitative"
+          },
+          {
+            "field": "n_runs",
+            "title": "Total Runs",
+            "type": "quantitative"
+          }
+        ],
+        "x": {
+          "field": "tier",
+          "sort": [
+            "T0",
+            "T1",
+            "T2",
+            "T3",
+            "T4",
+            "T5",
+            "T6"
+          ],
+          "title": "Tier",
+          "type": "ordinal"
+        },
+        "y": {
+          "field": "score_std",
+          "scale": {
+            "domain": [
+              0,
+              0.30000000000000004
+            ]
+          },
+          "title": "Score Std Dev",
+          "type": "quantitative"
+        }
+      },
+      "height": 300,
+      "title": "Panel B: Score Standard Deviation (Aggregated)",
+      "width": 400
+    }
+  ],
+  "data": {
+    "name": "data-bb706baa341468c027b1ad3197166dba"
+  },
+  "title": "Success Variance Aggregate (All Subtests Combined Per Tier)",
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.1.0.json",
+  "datasets": {
+    "data-bb706baa341468c027b1ad3197166dba": [
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "pass_variance": 0.06061385459533604,
+        "score_std": 0.2061683406032941,
+        "n_runs": 216
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "pass_variance": 0.032222222222222215,
+        "score_std": 0.13964693771559916,
+        "n_runs": 90
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "pass_variance": 0.021728395061728425,
+        "score_std": 0.1451223517122524,
+        "n_runs": 135
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "pass_variance": 0.02379535990481858,
+        "score_std": 0.14619083758210208,
+        "n_runs": 369
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "pass_variance": 0.023242630385487552,
+        "score_std": 0.14941207073530216,
+        "n_runs": 126
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pass_variance": 0.03566529492455423,
+        "score_std": 0.1491592486110924,
+        "n_runs": 135
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "pass_variance": 0.0,
+        "score_std": 0.1320112579374283,
+        "n_runs": 9
+      }
+    ]
+  }
+}

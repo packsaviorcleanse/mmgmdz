@@ -1,0 +1,8 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+name: B18 github-git-workflow
+description: Individual block B18 test
+extends_previous: false
+resources:
+  claude_md:
+    blocks:
+      - B18

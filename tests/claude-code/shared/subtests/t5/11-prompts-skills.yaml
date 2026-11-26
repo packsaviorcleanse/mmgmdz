@@ -1,0 +1,5 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+name: "Prompts + Skills"
+description: "Best prompts combined with best skills"
+extends_previous: true
+inherit_best_from: ["T0", "T1"]

@@ -1,0 +1,4 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Test fixture: Test-specific config overrides
+timeout_seconds: 1800
+max_cost_usd: 2.0

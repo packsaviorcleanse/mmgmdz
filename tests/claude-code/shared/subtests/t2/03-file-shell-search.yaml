@@ -1,0 +1,6 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+name: "File + Shell + Search"
+description: "File ops, Bash, WebSearch, WebFetch"
+extends_previous: true
+tools:
+  enabled: [Read, Write, Edit, Glob, Grep, Bash, WebSearch, WebFetch]

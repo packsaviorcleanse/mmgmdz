@@ -1,0 +1,8 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+name: CICD Skills
+description: 7 skills from the cicd category
+extends_previous: true
+resources:
+  skills:
+    categories:
+      - cicd

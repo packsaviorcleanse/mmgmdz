@@ -1,0 +1,7 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+name: "Sequential Thinking MCP"
+description: "Dynamic/reflective problem-solving through thought sequences"
+extends_previous: true
+mcp_servers:
+  - name: sequential-thinking
+    source: modelcontextprotocol/servers

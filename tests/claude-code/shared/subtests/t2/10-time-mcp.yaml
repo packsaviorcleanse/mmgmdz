@@ -1,0 +1,7 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+name: "Time MCP"
+description: "Time and timezone conversion capabilities"
+extends_previous: true
+mcp_servers:
+  - name: time
+    source: modelcontextprotocol/servers

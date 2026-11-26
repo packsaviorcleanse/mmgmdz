@@ -1,0 +1,8 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Test fixture: Tier 4 (Hierarchy)
+tier: "t4"
+name: "Hierarchy"
+description: "Nested orchestration with orchestrator agents"
+uses_tools: false
+uses_delegation: true
+uses_hierarchy: true

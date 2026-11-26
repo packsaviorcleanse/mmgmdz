@@ -1,0 +1,8 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Test fixture: Tier 6 (Super)
+tier: "t6"
+name: "Super"
+description: "Everything enabled at maximum capability"
+uses_tools: true
+uses_delegation: true
+uses_hierarchy: true

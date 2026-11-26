@@ -1,0 +1,8 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+name: shared-library-orchestrator
+description: 'L1 orchestrator: shared-library-orchestrator'
+extends_previous: true
+resources:
+  agents:
+    levels:
+      - 1

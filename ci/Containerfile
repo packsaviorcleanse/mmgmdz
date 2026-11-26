@@ -1,0 +1,216 @@
+# Containerfile for scylla-ci:latest
+# CI container for running tests, linting, and security scans.
+#
+# This image provides:
+# - Python 3.12 environment (same base as docker/Dockerfile)
+# - uv with the locked project environment (all groups + extras) pre-installed
+# - pre-commit hook environments baked in (largest speedup)
+# - BATS for shell testing
+# - Non-root user 'ci' for rootless Podman compatibility
+#
+# Toolchain: uv (Odysseus ADR-017; migrated from pixi + pip).
+#
+# Build (OCI-compliant — works with both podman and docker):
+#   podman build -f ci/Containerfile -t scylla-ci:local .
+#   docker build -f ci/Containerfile -t scylla-ci:local .
+#
+# Run:
+#   podman run --rm -v .:/workspace:Z scylla-ci:local uv run pytest tests/unit
+#   podman run --rm -v .:/workspace:Z scylla-ci:local uv run pre-commit run --all-files
+
+# ============================================================================
+# Stage 0: uv binary — installed from a pinned GitHub release so the checksum
+# is reproducible and the build resolves identically under podman/buildah and
+# docker without a registry dependency. (The ghcr.io astral-sh/uv image's tag
+# scheme tracks uv CLI versions but pulls can 403 on rootless hosts; the
+# release tarball avoids that entirely.)
+# ============================================================================
+FROM ubuntu:24.04@sha256:c4a8d5503dfb2a3eb8ab5f807da5bc69a85730fb49b5cfca2330194ebcc41c7b AS uv
+
+RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates \
+    && rm -rf /var/lib/apt/lists/* \
+    && curl -fsSL --retry 5 --retry-all-errors https://github.com/astral-sh/uv/releases/download/0.11.21/uv-x86_64-unknown-linux-gnu.tar.gz -o /tmp/uv.tar.gz \
+    && echo "8c88519b0ef0af9801fcdee419bbb12116bd9e6b18e162ae093c932d8b264050  /tmp/uv.tar.gz" | sha256sum --check \
+    && tar xzf /tmp/uv.tar.gz -C /usr/local/bin --strip-components=1 \
+    && rm /tmp/uv.tar.gz
+
+# ============================================================================
+# Stage 1: Builder — install uv and the locked project environment
+# ============================================================================
+# NOTE: docker/Dockerfile pins the same digest for python:3.13-slim.
+# If you update either digest, update both files together (see .github/workflows/digest-check.yml).
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7 AS builder
+
+ENV DEBIAN_FRONTEND=noninteractive \
+    PIP_NO_CACHE_DIR=1 \
+    PIP_DISABLE_PIP_VERSION_CHECK=1 \
+    # Keep the pre-commit cache at one absolute path in every stage. Its
+    # database and Node shims contain absolute paths and are not relocatable.
+    PRE_COMMIT_HOME=/opt/pre-commit-cache \
+    # Build the project virtualenv in a fixed, copyable location.
+    UV_PROJECT_ENVIRONMENT=/opt/scylla-venv \
+    # Bytecode-compile on install for faster cold starts.
+    UV_COMPILE_BYTECODE=1 \
+    # Copy (not hardlink) from the cache so the venv is self-contained for the
+    # runtime-stage COPY --from=builder.
+    UV_LINK_MODE=copy \
+    PATH="/opt/scylla-venv/bin:$PATH"
+
+# Install build dependencies + git (required by pre-commit hooks)
+# apt-get upgrade picks up any security patches released after the base image was pinned
+# libatomic1 is required by the Node binary that pre-commit's nodeenv installs
+# for the markdownlint-cli2 hook (the runtime stage installs it too).
+RUN apt-get update && apt-get upgrade -y && apt-get install -y --no-install-recommends \
+    git \
+    curl \
+    ca-certificates \
+    gcc \
+    g++ \
+    build-essential \
+    bats \
+    libatomic1 \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install uv (pinned 0.11.21 — keep in sync with astral-sh/setup-uv in
+# .github/workflows/*.yml when bumping).
+COPY --from=uv /usr/local/bin/uv /usr/local/bin/uvx /usr/local/bin/
+
+# Layer 1: Dependency files — cache layer invalidated only when deps change.
+# Copy in order of change frequency (least → most frequent). The editable
+# install of the project itself needs the force-included files to exist, so we
+# COPY only src/scylla/analysis/schemas/ and src/scylla/py.typed before syncing
+# (the rest of src/scylla/ is bind-mounted at runtime).
+WORKDIR /opt/scylla-build
+COPY uv.lock pyproject.toml .pre-commit-config.yaml README.md ./
+# hatchling build requires force-included files to exist for the wheel/editable build.
+COPY src/scylla/analysis/schemas/ src/scylla/analysis/schemas/
+COPY src/scylla/py.typed src/scylla/py.typed
+
+# Layer 2: Install the locked dependency set (all groups + extras) into the venv.
+# --no-install-project defers the project's own install (its full source tree is
+# not present in this layer) so this layer stays cached across source changes;
+# the project is installed editable at runtime against the mounted tree.
+RUN uv sync --all-groups --all-extras --locked --no-install-project
+
+# Layer 3: Install pre-commit hook environments.
+# Baking this in means 'pre-commit run --all-files' starts immediately,
+# without downloading hook repos or creating virtualenvs at CI time.
+# Hooks that use 'language: system' (uv run ...) just need uv + the venv available.
+# pre-commit install-hooks requires a git repo, so we init a temporary one.
+# markdownlint's nodeenv bundles npm, whose own tar dependency is not controlled
+# by uv.lock or .pre-commit-config.yaml. Patch that bundled copy to the current
+# fixed release (tar 8.x; the pinned Node runtime is 26.15.0, satisfying
+# engines.node >=22), using the npm registry tarball's published integrity
+# digest. Keep this in the hook-install RUN so no image layer retains the
+# vulnerable bundled tar tree.
+COPY ci/patch_precommit_node_tar.py /tmp/patch_precommit_node_tar.py
+RUN git init . && \
+    uv run pre-commit install-hooks && \
+    curl -fsSL --retry 5 --retry-all-errors \
+        https://registry.npmjs.org/tar/-/tar-8.1.9.tgz \
+        -o /tmp/tar-8.1.9.tgz && \
+    echo "3e5cacb396e85584718f3e8c24a5ac12f5dd0ac207a8885e63f13f66a6cd21bb0f861d08048bdfba69d21f38de653ded355de4e7edfbf98479b06a058bd64806  /tmp/tar-8.1.9.tgz" \
+        | sha512sum --check && \
+    mkdir /tmp/node-tar-package && \
+    tar xzf /tmp/tar-8.1.9.tgz -C /tmp/node-tar-package --strip-components=1 && \
+    python3 /tmp/patch_precommit_node_tar.py patch \
+        --cache-root "$PRE_COMMIT_HOME" \
+        --source /tmp/node-tar-package \
+        --expected-version 8.1.9 && \
+    rm -rf .git /tmp/node-tar-package /tmp/patch_precommit_node_tar.py \
+        /tmp/tar-8.1.9.tgz
+
+# ============================================================================
+# Stage 2: Runtime — minimal image without build tools
+# ============================================================================
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
+
+LABEL org.opencontainers.image.title="scylla-ci"
+LABEL org.opencontainers.image.description="CI container for Scylla — testing, linting, security scans"
+LABEL org.opencontainers.image.vendor="Scylla"
+LABEL org.opencontainers.image.source="https://github.com/HomericIntelligence/Scylla"
+
+ENV DEBIAN_FRONTEND=noninteractive \
+    PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PRE_COMMIT_HOME=/opt/pre-commit-cache \
+    UV_PROJECT_ENVIRONMENT=/opt/scylla-venv \
+    UV_LINK_MODE=copy \
+    UV_TOOL_DIR=/opt/uv-tools \
+    UV_TOOL_BIN_DIR=/usr/local/bin \
+    PATH="/opt/scylla-venv/bin:$PATH"
+
+# Runtime-only system packages (no build tools)
+# apt-get upgrade picks up any security patches released after the base image was pinned
+RUN apt-get update && apt-get upgrade -y && apt-get install -y --no-install-recommends \
+    git \
+    curl \
+    ca-certificates \
+    bats \
+    jq \
+    make \
+    libatomic1 \
+    && rm -rf /var/lib/apt/lists/*
+
+# The runtime environment is uv-managed; drop system pip so its vendored
+# dependency manifest (certifi/msgpack/setuptools/urllib3) is not shipped or
+# flagged by Trivy. ensurepip remains available for `python3 -m venv`.
+RUN rm -rf /usr/local/lib/python3.13/site-packages/pip \
+           /usr/local/lib/python3.13/site-packages/pip-*.dist-info \
+           /usr/local/bin/pip /usr/local/bin/pip3 /usr/local/bin/pip3.13
+
+# Copy the uv binaries from the release-tarball stage, and the pre-installed
+# project virtualenv from the builder stage.
+COPY --from=uv /usr/local/bin/uv /usr/local/bin/uvx /usr/local/bin/
+COPY --from=builder /opt/scylla-venv /opt/scylla-venv
+
+# Pinned security/test tools (keep in sync with .pre-commit-config.yaml and
+# the workflow pins — scripts/check_ci_version_sync.py asserts they agree):
+#   - gitleaks 8.30.1      (security-secrets-scan job)
+#   - nats-server v2.15.4  (integration-tests live broker)
+#   - check-jsonschema     (workflow schema gate; installed as a uv tool into
+#                           /opt/uv-tools with a /usr/local/bin shim)
+RUN curl -fsSL --retry 5 --retry-all-errors https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz -o /tmp/gitleaks.tar.gz \
+    && echo "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  /tmp/gitleaks.tar.gz" | sha256sum --check \
+    && tar xzf /tmp/gitleaks.tar.gz -C /usr/local/bin gitleaks \
+    && rm /tmp/gitleaks.tar.gz \
+    && curl -fsSL --retry 5 --retry-all-errors https://github.com/nats-io/nats-server/releases/download/v2.15.4/nats-server-v2.15.4-linux-amd64.tar.gz -o /tmp/nats.tar.gz \
+    && echo "f18e89a0646174fef4eae3ba9f6e8bec96f277657f089f1c2e6b51d3f37b9d85  /tmp/nats.tar.gz" | sha256sum --check \
+    && tar xzf /tmp/nats.tar.gz -C /usr/local/bin --strip-components=1 nats-server-v2.15.4-linux-amd64/nats-server \
+    && rm /tmp/nats.tar.gz \
+    && uv tool install check-jsonschema \
+    && chmod -R a+rX /opt/uv-tools
+
+# Create non-root user for rootless Podman compatibility
+# UID 1000 is the default first user on most Linux systems, matching typical
+# developer UIDs for smooth volume mount permissions without --userns=keep-id
+RUN groupadd -r ci && useradd -r -g ci -u 1000 -m -s /bin/bash ci
+
+# Preserve the cache's absolute path and give the final runtime user ownership.
+COPY --from=builder --chown=ci:ci /opt/pre-commit-cache /opt/pre-commit-cache
+# pip ships a CycloneDX SBOM (pip/_vendor/bom.cdx.json) listing setuptools
+# 70.3.0 even though it only vendors pkg_resources (no setuptools PackageIndex
+# code). Trivy trusts that third-party SBOM over installed metadata, so drop
+# the non-runtime SBOM from every pip copy in the image.
+RUN rm -f /opt/scylla-venv/lib/python3.13/site-packages/pip/_vendor/bom.cdx.json \
+          /opt/pre-commit-cache/*/py_env-*/lib/python*/site-packages/pip/_vendor/bom.cdx.json
+COPY --chown=ci:ci ci/patch_precommit_node_tar.py /tmp/patch_precommit_node_tar.py
+
+# The baked venv was built with --no-install-project; at runtime `uv run`
+# installs the project (editable) into it, so the ci user must own it.
+RUN chown -R ci:ci /opt/scylla-venv /opt/uv-tools
+
+# Working directory is the mounted repo root at runtime
+WORKDIR /workspace
+
+USER ci
+
+# Validate the active store as the final runtime user. This checks every npm
+# tar copy and executes markdownlint-cli2 from the same pre-commit cache.
+RUN python3 /tmp/patch_precommit_node_tar.py verify \
+        --cache-root "$PRE_COMMIT_HOME" \
+        --minimum-version 7.5.21 && \
+    rm /tmp/patch_precommit_node_tar.py
+
+# No ENTRYPOINT — commands are provided externally by CI or run_ci_local.sh
+# Example: podman run --rm -v .:/workspace:Z scylla-ci:local uv run pytest

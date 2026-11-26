@@ -1,0 +1,8 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+name: ci-failure-analyzer
+description: 'L3 agent: ci-failure-analyzer'
+extends_previous: true
+resources:
+  agents:
+    levels:
+      - 3

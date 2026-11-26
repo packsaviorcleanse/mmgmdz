@@ -1,0 +1,10 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Test fixture: Model configuration
+model_id: "test-model"
+name: "Test Model"
+provider: "test_provider"
+adapter: "test_adapter"
+temperature: 0.5
+max_tokens: 4096
+cost_per_1k_input: 0.01
+cost_per_1k_output: 0.03

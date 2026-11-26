@@ -1,0 +1,7 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+name: "Filesystem MCP"
+description: "Secure file operations with configurable access controls"
+extends_previous: true
+mcp_servers:
+  - name: filesystem
+    source: modelcontextprotocol/servers

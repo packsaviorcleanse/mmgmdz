@@ -1,0 +1,8 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+name: algorithm-review-specialist
+description: 'L3 agent: algorithm-review-specialist'
+extends_previous: true
+resources:
+  agents:
+    levels:
+      - 3

@@ -1,0 +1,8 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+name: Empty System Prompt
+description: No system prompt - absolute baseline for measuring prompt impact
+extends_previous: false
+system_prompt_mode: none
+resources:
+  claude_md:
+    blocks: []

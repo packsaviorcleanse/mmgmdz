@@ -1,0 +1,8 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+name: Other Skills
+description: 11 skills from the other category
+extends_previous: true
+resources:
+  skills:
+    categories:
+      - other

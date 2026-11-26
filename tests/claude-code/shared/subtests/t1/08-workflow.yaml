@@ -1,0 +1,8 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+name: Workflow Skills
+description: 5 skills from the workflow category
+extends_previous: true
+resources:
+  skills:
+    categories:
+      - workflow

@@ -1,0 +1,8 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+name: documentation-review-specialist
+description: 'L3 agent: documentation-review-specialist'
+extends_previous: true
+resources:
+  agents:
+    levels:
+      - 3

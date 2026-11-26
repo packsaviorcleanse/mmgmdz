@@ -1,0 +1,8 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+name: implementation-specialist
+description: 'L3 agent: implementation-specialist'
+extends_previous: true
+resources:
+  agents:
+    levels:
+      - 3

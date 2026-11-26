@@ -1,0 +1,8 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+name: All L5 Agents
+description: All 3 agents from level L5
+extends_previous: true
+resources:
+  agents:
+    levels:
+      - 5

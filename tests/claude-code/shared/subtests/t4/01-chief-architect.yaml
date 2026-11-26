@@ -1,0 +1,8 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+name: chief-architect
+description: 'L0 orchestrator: chief-architect'
+extends_previous: true
+resources:
+  agents:
+    levels:
+      - 0

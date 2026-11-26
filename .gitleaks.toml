@@ -1,0 +1,7 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+[allowlist]
+  description = "Allowlist for test fixtures and dryrun data containing example API keys"
+  paths = [
+    '''tests/fixtures/''',
+    '''docs/paper-dryrun-data/''',
+  ]

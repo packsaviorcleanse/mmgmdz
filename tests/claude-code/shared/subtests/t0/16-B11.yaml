@@ -1,0 +1,8 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+name: B11 output-style
+description: Individual block B11 test
+extends_previous: false
+resources:
+  claude_md:
+    blocks:
+      - B11

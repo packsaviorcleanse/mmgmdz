@@ -1,0 +1,414 @@
+{
+  "config": {
+    "font": "serif",
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 13,
+      "gridColor": "#e0e0e0",
+      "domainColor": "#333333"
+    },
+    "legend": {
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "title": {
+      "fontSize": 14,
+      "anchor": "start",
+      "fontWeight": "normal"
+    },
+    "view": {
+      "stroke": null,
+      "continuousWidth": 400,
+      "continuousHeight": 300
+    },
+    "mark": {
+      "tooltip": true
+    }
+  },
+  "data": {
+    "name": "data-5f744b167d6c52139a746a30694165ce"
+  },
+  "facet": {
+    "column": {
+      "field": "agent_model",
+      "title": null,
+      "type": "nominal"
+    }
+  },
+  "spec": {
+    "mark": {
+      "type": "bar"
+    },
+    "encoding": {
+      "color": {
+        "field": "grade",
+        "scale": {
+          "domain": [
+            "F",
+            "D",
+            "C",
+            "B",
+            "A",
+            "S"
+          ],
+          "range": [
+            "#e74c3c",
+            "#e67e22",
+            "#f39c12",
+            "#3498db",
+            "#2ecc71",
+            "#FFD700"
+          ]
+        },
+        "sort": [
+          "F",
+          "D",
+          "C",
+          "B",
+          "A",
+          "S"
+        ],
+        "title": "Grade",
+        "type": "ordinal"
+      },
+      "order": {
+        "field": "grade",
+        "sort": "ascending",
+        "type": "ordinal"
+      },
+      "tooltip": [
+        {
+          "field": "tier",
+          "title": "Tier",
+          "type": "ordinal"
+        },
+        {
+          "field": "grade",
+          "title": "Grade",
+          "type": "ordinal"
+        },
+        {
+          "field": "count",
+          "title": "Count",
+          "type": "quantitative"
+        },
+        {
+          "field": "total",
+          "title": "Total Runs",
+          "type": "quantitative"
+        },
+        {
+          "field": "proportion",
+          "format": ".2%",
+          "title": "Proportion",
+          "type": "quantitative"
+        }
+      ],
+      "x": {
+        "field": "tier_label",
+        "sort": {
+          "field": "tier",
+          "order": "ascending"
+        },
+        "title": "Tier",
+        "type": "nominal"
+      },
+      "y": {
+        "field": "proportion",
+        "stack": "normalize",
+        "title": "Proportion",
+        "type": "quantitative"
+      }
+    }
+  },
+  "resolve": {
+    "scale": {
+      "x": "independent"
+    }
+  },
+  "title": "Grade Distribution by Tier",
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.1.0.json",
+  "datasets": {
+    "data-5f744b167d6c52139a746a30694165ce": [
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "grade": "A",
+        "count": 110,
+        "total": 216,
+        "proportion": 0.5092592592592593,
+        "tier_label": "T0 (n=216)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "grade": "B",
+        "count": 73,
+        "total": 216,
+        "proportion": 0.33796296296296297,
+        "tier_label": "T0 (n=216)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "grade": "C",
+        "count": 18,
+        "total": 216,
+        "proportion": 0.08333333333333333,
+        "tier_label": "T0 (n=216)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "grade": "D",
+        "count": 1,
+        "total": 216,
+        "proportion": 0.004629629629629629,
+        "tier_label": "T0 (n=216)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "grade": "F",
+        "count": 8,
+        "total": 216,
+        "proportion": 0.037037037037037035,
+        "tier_label": "T0 (n=216)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "grade": "S",
+        "count": 6,
+        "total": 216,
+        "proportion": 0.027777777777777776,
+        "tier_label": "T0 (n=216)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "grade": "A",
+        "count": 46,
+        "total": 90,
+        "proportion": 0.5111111111111111,
+        "tier_label": "T1 (n=90)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "grade": "B",
+        "count": 33,
+        "total": 90,
+        "proportion": 0.36666666666666664,
+        "tier_label": "T1 (n=90)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "grade": "C",
+        "count": 6,
+        "total": 90,
+        "proportion": 0.06666666666666667,
+        "tier_label": "T1 (n=90)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "grade": "S",
+        "count": 5,
+        "total": 90,
+        "proportion": 0.05555555555555555,
+        "tier_label": "T1 (n=90)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "grade": "A",
+        "count": 71,
+        "total": 135,
+        "proportion": 0.5259259259259259,
+        "tier_label": "T2 (n=135)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "grade": "B",
+        "count": 47,
+        "total": 135,
+        "proportion": 0.34814814814814815,
+        "tier_label": "T2 (n=135)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "grade": "C",
+        "count": 13,
+        "total": 135,
+        "proportion": 0.0962962962962963,
+        "tier_label": "T2 (n=135)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "grade": "D",
+        "count": 1,
+        "total": 135,
+        "proportion": 0.007407407407407408,
+        "tier_label": "T2 (n=135)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "grade": "S",
+        "count": 3,
+        "total": 135,
+        "proportion": 0.022222222222222223,
+        "tier_label": "T2 (n=135)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "grade": "A",
+        "count": 197,
+        "total": 369,
+        "proportion": 0.5338753387533876,
+        "tier_label": "T3 (n=369)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "grade": "B",
+        "count": 132,
+        "total": 369,
+        "proportion": 0.35772357723577236,
+        "tier_label": "T3 (n=369)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "grade": "C",
+        "count": 27,
+        "total": 369,
+        "proportion": 0.07317073170731707,
+        "tier_label": "T3 (n=369)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "grade": "D",
+        "count": 3,
+        "total": 369,
+        "proportion": 0.008130081300813009,
+        "tier_label": "T3 (n=369)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "grade": "S",
+        "count": 10,
+        "total": 369,
+        "proportion": 0.02710027100271003,
+        "tier_label": "T3 (n=369)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "grade": "A",
+        "count": 65,
+        "total": 126,
+        "proportion": 0.5158730158730159,
+        "tier_label": "T4 (n=126)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "grade": "B",
+        "count": 42,
+        "total": 126,
+        "proportion": 0.3333333333333333,
+        "tier_label": "T4 (n=126)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "grade": "C",
+        "count": 11,
+        "total": 126,
+        "proportion": 0.0873015873015873,
+        "tier_label": "T4 (n=126)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "grade": "S",
+        "count": 8,
+        "total": 126,
+        "proportion": 0.06349206349206349,
+        "tier_label": "T4 (n=126)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "grade": "A",
+        "count": 68,
+        "total": 135,
+        "proportion": 0.5037037037037037,
+        "tier_label": "T5 (n=135)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "grade": "B",
+        "count": 51,
+        "total": 135,
+        "proportion": 0.37777777777777777,
+        "tier_label": "T5 (n=135)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "grade": "C",
+        "count": 7,
+        "total": 135,
+        "proportion": 0.05185185185185185,
+        "tier_label": "T5 (n=135)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "grade": "D",
+        "count": 2,
+        "total": 135,
+        "proportion": 0.014814814814814815,
+        "tier_label": "T5 (n=135)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "grade": "S",
+        "count": 7,
+        "total": 135,
+        "proportion": 0.05185185185185185,
+        "tier_label": "T5 (n=135)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "grade": "A",
+        "count": 5,
+        "total": 9,
+        "proportion": 0.5555555555555556,
+        "tier_label": "T6 (n=9)"
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "grade": "B",
+        "count": 4,
+        "total": 9,
+        "proportion": 0.4444444444444444,
+        "tier_label": "T6 (n=9)"
+      }
+    ]
+  }
+}

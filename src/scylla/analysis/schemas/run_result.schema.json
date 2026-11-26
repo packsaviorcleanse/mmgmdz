@@ -1,0 +1,209 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://scylla.ai/schemas/run_result.schema.json",
+  "title": "RunResult",
+  "description": "Schema for run_result.json files containing experiment run data",
+  "type": "object",
+  "required": [
+    "run_number",
+    "exit_code"
+  ],
+  "properties": {
+    "run_number": {
+      "type": "integer",
+      "description": "The run number (1-indexed)",
+      "minimum": 1
+    },
+    "exit_code": {
+      "type": "integer",
+      "description": "Process exit code"
+    },
+    "token_stats": {
+      "type": "object",
+      "description": "Detailed token usage statistics",
+      "properties": {
+        "input_tokens": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "output_tokens": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "cache_creation_tokens": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "cache_read_tokens": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "tokens_input": {
+      "type": "integer",
+      "description": "Total input tokens (legacy field)",
+      "minimum": 0
+    },
+    "tokens_output": {
+      "type": "integer",
+      "description": "Output tokens (legacy field)",
+      "minimum": 0
+    },
+    "cost_usd": {
+      "type": "number",
+      "description": "Total cost in USD",
+      "minimum": 0
+    },
+    "duration_seconds": {
+      "type": "number",
+      "description": "Total execution duration (agent + judge)",
+      "minimum": 0
+    },
+    "agent_duration_seconds": {
+      "type": "number",
+      "description": "Agent execution time",
+      "minimum": 0
+    },
+    "judge_duration_seconds": {
+      "type": "number",
+      "description": "Judge evaluation time",
+      "minimum": 0
+    },
+    "judge_score": {
+      "type": "number",
+      "description": "Consensus score from all judges (0.0 - 1.0)",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "judge_passed": {
+      "type": "boolean",
+      "description": "Consensus passed from majority vote"
+    },
+    "judge_grade": {
+      "type": "string",
+      "description": "Letter grade (S/A/B/C/D/F)",
+      "pattern": "^[SABCDF]$"
+    },
+    "judge_reasoning": {
+      "type": "string",
+      "description": "Primary judge's reasoning text"
+    },
+    "judges": {
+      "type": "array",
+      "description": "Individual judge results (for multi-judge runs)",
+      "items": {
+        "type": "object",
+        "required": ["model", "judge_number"],
+        "properties": {
+          "model": {
+            "type": "string",
+            "description": "Model ID of the judge"
+          },
+          "score": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          },
+          "passed": {
+            "type": "boolean"
+          },
+          "grade": {
+            "type": "string",
+            "pattern": "^[SABCDF]$"
+          },
+          "reasoning": {
+            "type": "string"
+          },
+          "judge_number": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "workspace_path": {
+      "type": "string",
+      "description": "Path to preserved workspace"
+    },
+    "logs_path": {
+      "type": "string",
+      "description": "Path to execution logs"
+    },
+    "command_log_path": {
+      "type": ["string", "null"],
+      "description": "Path to command log JSON"
+    },
+    "criteria_scores": {
+      "type": "object",
+      "description": "Per-criterion scores from judge",
+      "additionalProperties": true
+    },
+    "process_metrics": {
+      "type": "object",
+      "description": "Pre-computed process metrics for this run",
+      "properties": {
+        "r_prog": {
+          "type": "number",
+          "description": "Fine-Grained Progress Rate (0.0 - 1.0)",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "strategic_drift": {
+          "type": "number",
+          "description": "Strategic Drift score (0 = no drift, 1 = complete drift)",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "cfp": {
+          "type": "number",
+          "description": "Change Fail Percentage (0.0 - 1.0)",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "pr_revert_rate": {
+          "type": "number",
+          "description": "PR Revert Rate (0.0 - 1.0)",
+          "minimum": 0.0,
+          "maximum": 1.0
+        }
+      },
+      "additionalProperties": false
+    },
+    "progress_tracking": {
+      "type": "array",
+      "description": "Progress step tracking data for computing R_Prog and strategic drift",
+      "items": {
+        "type": "object",
+        "properties": {
+          "step_id": {"type": "string"},
+          "description": {"type": "string"},
+          "weight": {"type": "number", "minimum": 0},
+          "completed": {"type": "boolean"},
+          "goal_alignment": {"type": "number", "minimum": 0, "maximum": 1}
+        },
+        "required": ["step_id", "description"],
+        "additionalProperties": false
+      }
+    },
+    "changes": {
+      "type": "array",
+      "description": "Change result data for computing CFP and PR revert rate",
+      "items": {
+        "type": "object",
+        "properties": {
+          "change_id": {"type": "string"},
+          "description": {"type": "string"},
+          "succeeded": {"type": "boolean"},
+          "caused_failure": {"type": "boolean"},
+          "reverted": {"type": "boolean"}
+        },
+        "required": ["change_id", "description"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": true
+}

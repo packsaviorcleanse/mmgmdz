@@ -1,0 +1,8 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+name: data-engineering-review-specialist
+description: 'L3 agent: data-engineering-review-specialist'
+extends_previous: true
+resources:
+  agents:
+    levels:
+      - 3

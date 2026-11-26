@@ -1,0 +1,207 @@
+{
+  "config": {
+    "font": "serif",
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 13,
+      "gridColor": "#e0e0e0",
+      "domainColor": "#333333"
+    },
+    "legend": {
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "title": {
+      "fontSize": 14,
+      "anchor": "start",
+      "fontWeight": "normal"
+    },
+    "view": {
+      "stroke": null,
+      "continuousWidth": 400,
+      "continuousHeight": 300
+    },
+    "mark": {
+      "tooltip": true
+    }
+  },
+  "data": {
+    "name": "data-1c96562ca590ce6cf1811d31fb88cc0e"
+  },
+  "facet": {
+    "column": {
+      "field": "tier",
+      "sort": [
+        "T0",
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6"
+      ],
+      "title": "Tier",
+      "type": "ordinal"
+    }
+  },
+  "spec": {
+    "mark": {
+      "type": "bar"
+    },
+    "encoding": {
+      "color": {
+        "field": "metric",
+        "scale": {
+          "domain": [
+            "Impl-Rate",
+            "Pass-Rate"
+          ],
+          "range": [
+            "#1f77b4",
+            "#ff7f0e"
+          ]
+        },
+        "title": "Metric",
+        "type": "nominal"
+      },
+      "tooltip": [
+        {
+          "field": "agent_model",
+          "title": "Model",
+          "type": "nominal"
+        },
+        {
+          "field": "tier",
+          "title": "Tier",
+          "type": "ordinal"
+        },
+        {
+          "field": "metric",
+          "title": "Metric",
+          "type": "nominal"
+        },
+        {
+          "field": "value",
+          "format": ".3f",
+          "title": "Rate",
+          "type": "quantitative"
+        }
+      ],
+      "x": {
+        "field": "agent_model",
+        "title": "Agent Model",
+        "type": "nominal"
+      },
+      "xOffset": {
+        "field": "metric",
+        "type": "nominal"
+      },
+      "y": {
+        "field": "value",
+        "scale": {
+          "domain": [
+            0,
+            1
+          ]
+        },
+        "title": "Rate",
+        "type": "quantitative"
+      }
+    }
+  },
+  "resolve": {
+    "scale": {
+      "x": "independent"
+    }
+  },
+  "title": "Implementation Rate vs Pass-Rate per Tier",
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.1.0.json",
+  "datasets": {
+    "data-1c96562ca590ce6cf1811d31fb88cc0e": [
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "metric": "Impl-Rate",
+        "value": 0.8686050161252894
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "metric": "Pass-Rate",
+        "value": 0.9351851851851852
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "metric": "Impl-Rate",
+        "value": 0.9059389454619687
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "metric": "Pass-Rate",
+        "value": 0.9666666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "metric": "Impl-Rate",
+        "value": 0.8951676417431015
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "metric": "Pass-Rate",
+        "value": 0.9777777777777777
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "metric": "Impl-Rate",
+        "value": 0.9079996018466816
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "metric": "Pass-Rate",
+        "value": 0.975609756097561
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "metric": "Impl-Rate",
+        "value": 0.9147645024520071
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "metric": "Pass-Rate",
+        "value": 0.9761904761904762
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "metric": "Impl-Rate",
+        "value": 0.8944281458854879
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "metric": "Pass-Rate",
+        "value": 0.9629629629629629
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "metric": "Impl-Rate",
+        "value": 0.913146309028662
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "metric": "Pass-Rate",
+        "value": 1.0
+      }
+    ]
+  }
+}

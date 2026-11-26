@@ -1,0 +1,2589 @@
+{
+  "config": {
+    "font": "serif",
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 13,
+      "gridColor": "#e0e0e0",
+      "domainColor": "#333333"
+    },
+    "legend": {
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "title": {
+      "fontSize": 14,
+      "anchor": "start",
+      "fontWeight": "normal"
+    },
+    "view": {
+      "stroke": null,
+      "continuousWidth": 400,
+      "continuousHeight": 300
+    },
+    "mark": {
+      "tooltip": true
+    }
+  },
+  "hconcat": [
+    {
+      "data": {
+        "name": "data-607e7408842b32f224a1efa33c6acee2"
+      },
+      "mark": {
+        "type": "boxplot",
+        "size": 40
+      },
+      "encoding": {
+        "color": {
+          "field": "judge_display",
+          "legend": null,
+          "scale": {
+            "domain": [
+              "claude-haiku-4-5",
+              "claude-opus-4-6",
+              "claude-sonnet-4-6"
+            ],
+            "range": [
+              "#72B7B2",
+              "#4C78A8",
+              "#E45756"
+            ]
+          },
+          "title": "Judge",
+          "type": "nominal"
+        },
+        "x": {
+          "field": "judge_display",
+          "sort": [
+            "claude-haiku-4-5",
+            "claude-opus-4-6",
+            "claude-sonnet-4-6"
+          ],
+          "title": "Judge Model",
+          "type": "nominal"
+        },
+        "y": {
+          "field": "judge_score",
+          "scale": {
+            "domain": [
+              0.0,
+              1.0
+            ]
+          },
+          "title": "Judge Score",
+          "type": "quantitative"
+        }
+      },
+      "title": "Panel A: Score Distribution per Judge",
+      "width": 300
+    },
+    {
+      "data": {
+        "name": "data-bdfa566f8aa5da0c971e08f9af4dac91"
+      },
+      "mark": {
+        "type": "bar"
+      },
+      "encoding": {
+        "color": {
+          "field": "judge_display",
+          "legend": null,
+          "scale": {
+            "domain": [
+              "claude-haiku-4-5",
+              "claude-opus-4-6",
+              "claude-sonnet-4-6"
+            ],
+            "range": [
+              "#72B7B2",
+              "#4C78A8",
+              "#E45756"
+            ]
+          },
+          "type": "nominal"
+        },
+        "tooltip": [
+          {
+            "field": "judge_display",
+            "title": "Judge",
+            "type": "nominal"
+          },
+          {
+            "field": "score_std",
+            "format": ".3f",
+            "title": "Std Dev",
+            "type": "quantitative"
+          }
+        ],
+        "x": {
+          "field": "judge_display",
+          "sort": [
+            "claude-haiku-4-5",
+            "claude-opus-4-6",
+            "claude-sonnet-4-6"
+          ],
+          "title": "Judge Model",
+          "type": "nominal"
+        },
+        "y": {
+          "field": "score_std",
+          "scale": {
+            "domain": [
+              0,
+              0.35000000000000003
+            ]
+          },
+          "title": "Score Std Dev",
+          "type": "quantitative"
+        }
+      },
+      "title": "Panel B: Scoring Standard Deviation",
+      "width": 300
+    }
+  ],
+  "title": "Judge Variance - T5",
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.1.0.json",
+  "datasets": {
+    "data-607e7408842b32f224a1efa33c6acee2": [
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.95,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.92,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.89,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.95,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.96,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.94,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.93,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.95,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.94,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.92,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.91,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.92,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.93,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.91,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.936,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.95,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.95,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.924,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.92,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.9286,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.93,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.95,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.9286,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.92,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.92,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.95,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.95,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.92,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.92,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.92,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.92,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.9236,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.95,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.91,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.9286,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.94,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.92,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.95,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.89,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.939,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.94,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.89,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.89,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.95,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.95,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.92,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.91,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.87,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.95,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.95,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.941,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.95,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.92,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.89,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.92,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.929,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.95,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.92,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.929,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.96,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.95,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.92,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.9,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.92,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.97,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.92,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.92,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.94,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.92,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.94,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.92,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.91,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.95,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.89,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.946,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.95,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.95,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.9236,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.95,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.92,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.94,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.92,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.95,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.91,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.94,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.95,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.92,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.93,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.95,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.9286,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.92,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.95,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.96,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.95,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.936,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.92,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.95,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.9286,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.95,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.94,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.92,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.92,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.929,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.92,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.91,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.92,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.78,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.886,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.52,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.74,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.77,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.82,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.884,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.52,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.82,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.823,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.45,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.82,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.83,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.45,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.78,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.88,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.82,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.91,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.58,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.77,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.82,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.45,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.8,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.8,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.36,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.82,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.869,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.82,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.84,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.62,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.82,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.854,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.52,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.78,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.83,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.68,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.79,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.86,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.62,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.76,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.89,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.52,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.72,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.835,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.62,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.79,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.87,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.52,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.81,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.86,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.45,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.76,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.87,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.42,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.82,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.821,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.68,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.73,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.06,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.76,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.878,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.52,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.76,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.82,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.68,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.72,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.877,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.52,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.76,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.88,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.45,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.77,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.887,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.42,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.81,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.82,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.52,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.73,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.834,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.69,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.72,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.884,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.58,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.82,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.756,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.28,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.82,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.42,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.72,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.845,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.52,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.76,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.883,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.82,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.82,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.72,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.84,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.814,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.51,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.81,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.843,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.52,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.79,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.871,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.32,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.82,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.853,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.62,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.78,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.74,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.42,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.82,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.876,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.45,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.77,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.89,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.52,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.85,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.87,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.34,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.81,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.87,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.62,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.87,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.93,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.68,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.82,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.849,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.58,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.83,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.83,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.5,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.625,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.625,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.55,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.875,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.625,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.9375,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.625,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.875,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.5,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.875,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.9375,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 1.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.75,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 1.0,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.0,
+        "judge_display": "claude-haiku-4-5"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-opus-4-6",
+        "judge_score": 0.875,
+        "judge_display": "claude-opus-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-sonnet-4-6",
+        "judge_score": 0.75,
+        "judge_display": "claude-sonnet-4-6"
+      },
+      {
+        "tier": "T5",
+        "judge_model": "claude-haiku-4-5",
+        "judge_score": 0.0,
+        "judge_display": "claude-haiku-4-5"
+      }
+    ],
+    "data-bdfa566f8aa5da0c971e08f9af4dac91": [
+      {
+        "judge_display": "claude-haiku-4-5",
+        "score_std": 0.32913198066507815
+      },
+      {
+        "judge_display": "claude-opus-4-6",
+        "score_std": 0.07915081014284475
+      },
+      {
+        "judge_display": "claude-sonnet-4-6",
+        "score_std": 0.16772152244757768
+      }
+    ]
+  }
+}

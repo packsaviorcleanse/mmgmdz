@@ -1,0 +1,1673 @@
+{
+  "config": {
+    "font": "serif",
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 13,
+      "gridColor": "#e0e0e0",
+      "domainColor": "#333333"
+    },
+    "legend": {
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "title": {
+      "fontSize": 14,
+      "anchor": "start",
+      "fontWeight": "normal"
+    },
+    "view": {
+      "stroke": null,
+      "continuousWidth": 400,
+      "continuousHeight": 300
+    },
+    "mark": {
+      "tooltip": true
+    }
+  },
+  "data": {
+    "name": "data-a2f8431409e7f6fea96e25002d62dcf0"
+  },
+  "mark": {
+    "type": "bar"
+  },
+  "encoding": {
+    "x": {
+      "bin": {
+        "step": 0.05
+      },
+      "field": "judge_score",
+      "title": "Judge Score",
+      "type": "quantitative"
+    },
+    "y": {
+      "aggregate": "count",
+      "title": "Count",
+      "type": "quantitative"
+    }
+  },
+  "height": 300,
+  "title": "Judge Score Distribution - T5",
+  "width": 400,
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.1.0.json",
+  "datasets": {
+    "data-a2f8431409e7f6fea96e25002d62dcf0": [
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.89
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.96
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.94
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.94
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.91
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.91
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.936
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.924
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.9286
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.9286
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.9236
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.91
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.9286
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.94
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.89
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.939
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.94
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.89
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.89
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.91
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.87
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.941
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.89
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.929
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.929
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.96
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.9
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.97
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.94
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.94
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.91
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.89
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.946
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.9236
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.94
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.91
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.94
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.9286
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.96
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.936
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.9286
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.95
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.94
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.929
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.91
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.92
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.78
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.886
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.52
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.74
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.77
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.82
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.884
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.52
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.82
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.823
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.45
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.82
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.83
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.45
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.78
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.88
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.82
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.91
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.58
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.77
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.82
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.45
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.8
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.8
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.36
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.82
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.869
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.82
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.84
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.62
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.82
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.854
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.52
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.78
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.83
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.68
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.79
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.86
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.62
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.76
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.89
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.52
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.72
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.835
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.62
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.79
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.87
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.52
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.81
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.86
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.45
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.76
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.87
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.42
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.82
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.821
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.68
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.73
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.06
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.76
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.878
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.52
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.76
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.82
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.68
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.72
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.877
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.52
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.76
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.88
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.45
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.77
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.887
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.42
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.81
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.82
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.52
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.73
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.834
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.69
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.72
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.884
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.58
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.82
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.756
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.28
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.82
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.42
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.72
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.845
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.52
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.76
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.883
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.82
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.82
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.72
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.84
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.814
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.51
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.81
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.843
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.52
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.79
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.871
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.32
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.82
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.853
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.62
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.78
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.74
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.42
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.82
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.876
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.45
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.77
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.89
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.52
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.85
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.87
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.34
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.81
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.87
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.62
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.87
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.93
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.68
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.82
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.849
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.58
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.83
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.83
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.5
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.625
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.625
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.55
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.625
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.9375
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.625
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.5
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.9375
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.75
+      },
+      {
+        "tier": "T5",
+        "judge_score": 1.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.0
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.875
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.75
+      },
+      {
+        "tier": "T5",
+        "judge_score": 0.0
+      }
+    ]
+  }
+}

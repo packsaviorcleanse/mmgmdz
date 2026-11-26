@@ -1,0 +1,7 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+name: "Playwright MCP"
+description: "Web automation and testing via accessibility trees"
+extends_previous: true
+mcp_servers:
+  - name: playwright
+    source: third-party

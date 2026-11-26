@@ -1,0 +1,8 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+name: code-review-orchestrator
+description: 'L2 agent: code-review-orchestrator'
+extends_previous: true
+resources:
+  agents:
+    levels:
+      - 2

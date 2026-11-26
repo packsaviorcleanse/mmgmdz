@@ -1,0 +1,1157 @@
+{
+  "config": {
+    "font": "serif",
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 13,
+      "gridColor": "#e0e0e0",
+      "domainColor": "#333333"
+    },
+    "legend": {
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "title": {
+      "fontSize": 14,
+      "anchor": "start",
+      "fontWeight": "normal"
+    },
+    "view": {
+      "stroke": null,
+      "continuousWidth": 400,
+      "continuousHeight": 300
+    },
+    "mark": {
+      "tooltip": true
+    }
+  },
+  "hconcat": [
+    {
+      "facet": {
+        "row": {
+          "field": "agent_model",
+          "title": null,
+          "type": "nominal"
+        }
+      },
+      "spec": {
+        "mark": {
+          "type": "rect"
+        },
+        "encoding": {
+          "color": {
+            "field": "pass_variance",
+            "scale": {
+              "domain": [
+                0,
+                0.25
+              ],
+              "scheme": "viridis"
+            },
+            "title": "Pass Variance",
+            "type": "quantitative"
+          },
+          "tooltip": [
+            {
+              "field": "tier",
+              "title": "Tier",
+              "type": "ordinal"
+            },
+            {
+              "field": "subtest",
+              "title": "Subtest",
+              "type": "ordinal"
+            },
+            {
+              "field": "pass_variance",
+              "format": ".3f",
+              "title": "Pass Variance",
+              "type": "quantitative"
+            },
+            {
+              "field": "n_runs",
+              "title": "Runs",
+              "type": "quantitative"
+            }
+          ],
+          "x": {
+            "field": "tier",
+            "sort": [
+              "T0",
+              "T1",
+              "T2",
+              "T3",
+              "T4",
+              "T5",
+              "T6"
+            ],
+            "title": "Tier",
+            "type": "ordinal"
+          },
+          "y": {
+            "field": "subtest",
+            "sort": "ascending",
+            "title": "Subtest",
+            "type": "ordinal"
+          }
+        },
+        "height": 600,
+        "title": "Panel A: Pass/Fail Variance (Bernoulli)",
+        "width": 400
+      },
+      "resolve": {
+        "scale": {
+          "y": "independent"
+        }
+      }
+    },
+    {
+      "facet": {
+        "row": {
+          "field": "agent_model",
+          "title": null,
+          "type": "nominal"
+        }
+      },
+      "spec": {
+        "mark": {
+          "type": "rect"
+        },
+        "encoding": {
+          "color": {
+            "field": "score_std",
+            "scale": {
+              "domain": [
+                0,
+                0.35000000000000003
+              ],
+              "scheme": "plasma"
+            },
+            "title": "Score Std Dev",
+            "type": "quantitative"
+          },
+          "tooltip": [
+            {
+              "field": "tier",
+              "title": "Tier",
+              "type": "ordinal"
+            },
+            {
+              "field": "subtest",
+              "title": "Subtest",
+              "type": "ordinal"
+            },
+            {
+              "field": "score_std",
+              "format": ".3f",
+              "title": "Score Std Dev",
+              "type": "quantitative"
+            },
+            {
+              "field": "n_runs",
+              "title": "Runs",
+              "type": "quantitative"
+            }
+          ],
+          "x": {
+            "field": "tier",
+            "sort": [
+              "T0",
+              "T1",
+              "T2",
+              "T3",
+              "T4",
+              "T5",
+              "T6"
+            ],
+            "title": "Tier",
+            "type": "ordinal"
+          },
+          "y": {
+            "field": "subtest",
+            "sort": "ascending",
+            "title": "Subtest",
+            "type": "ordinal"
+          }
+        },
+        "height": 600,
+        "title": "Panel B: Score Standard Deviation",
+        "width": 400
+      },
+      "resolve": {
+        "scale": {
+          "y": "independent"
+        }
+      }
+    }
+  ],
+  "data": {
+    "name": "data-2ca4dbc567bd3077c1ef25bf58e6dee3"
+  },
+  "title": "Success Variance Per Subtest (Per-Tier View)",
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.1.0.json",
+  "datasets": {
+    "data-2ca4dbc567bd3077c1ef25bf58e6dee3": [
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "00",
+        "pass_variance": 0.09876543209876543,
+        "score_std": 0.3287732717200881,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "01",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.15373100605350315,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "02",
+        "pass_variance": 0.0,
+        "score_std": 0.1370678182146468,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "03",
+        "pass_variance": 0.0,
+        "score_std": 0.13288894695279296,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "04",
+        "pass_variance": 0.0,
+        "score_std": 0.1762395311661916,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "05",
+        "pass_variance": 0.0,
+        "score_std": 0.16269243819072982,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "06",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.17281636082240953,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "07",
+        "pass_variance": 0.0,
+        "score_std": 0.13814153370124907,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "08",
+        "pass_variance": 0.0,
+        "score_std": 0.14920232265759054,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "09",
+        "pass_variance": 0.0,
+        "score_std": 0.1110887233000922,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "10",
+        "pass_variance": 0.0,
+        "score_std": 0.1197144679107772,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "11",
+        "pass_variance": 0.0,
+        "score_std": 0.13926587725606454,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "12",
+        "pass_variance": 0.0,
+        "score_std": 0.11732552057322301,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "13",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.15556222743628437,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "14",
+        "pass_variance": 0.0,
+        "score_std": 0.1507109702319275,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "15",
+        "pass_variance": 0.0,
+        "score_std": 0.11498411820017408,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "16",
+        "pass_variance": 0.0,
+        "score_std": 0.1339550090308102,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "17",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.15179513789607654,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "18",
+        "pass_variance": 0.0,
+        "score_std": 0.11236767251821357,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "19",
+        "pass_variance": 0.0,
+        "score_std": 0.12379075585263989,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "20",
+        "pass_variance": 0.0,
+        "score_std": 0.14675544282921846,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "21",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.20071768439068965,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "22",
+        "pass_variance": 0.0,
+        "score_std": 0.14403132739652488,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T0",
+        "subtest": "23",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.18732370362095555,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "subtest": "01",
+        "pass_variance": 0.0,
+        "score_std": 0.13785841043317051,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "subtest": "02",
+        "pass_variance": 0.0,
+        "score_std": 0.16255151927851394,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "subtest": "03",
+        "pass_variance": 0.1728395061728395,
+        "score_std": 0.19151091932895686,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "subtest": "04",
+        "pass_variance": 0.0,
+        "score_std": 0.12302588681720808,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "subtest": "05",
+        "pass_variance": 0.0,
+        "score_std": 0.14277349853077095,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "subtest": "06",
+        "pass_variance": 0.0,
+        "score_std": 0.16596037047410217,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "subtest": "07",
+        "pass_variance": 0.0,
+        "score_std": 0.09443104480107282,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "subtest": "08",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.16424082401036882,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "subtest": "09",
+        "pass_variance": 0.0,
+        "score_std": 0.1408947124628884,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T1",
+        "subtest": "10",
+        "pass_variance": 0.0,
+        "score_std": 0.11680037311795641,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "subtest": "01",
+        "pass_variance": 0.0,
+        "score_std": 0.1555517781287387,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "subtest": "02",
+        "pass_variance": 0.0,
+        "score_std": 0.12405815616520792,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "subtest": "03",
+        "pass_variance": 0.0,
+        "score_std": 0.15898903332006703,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "subtest": "04",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.17190820386344438,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "subtest": "05",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.14888986774139262,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "subtest": "06",
+        "pass_variance": 0.0,
+        "score_std": 0.16373331165550584,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "subtest": "07",
+        "pass_variance": 0.0,
+        "score_std": 0.15084228252559315,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "subtest": "08",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.21415496321963903,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "subtest": "09",
+        "pass_variance": 0.0,
+        "score_std": 0.12373859144319399,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "subtest": "10",
+        "pass_variance": 0.0,
+        "score_std": 0.11978145582891295,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "subtest": "11",
+        "pass_variance": 0.0,
+        "score_std": 0.15369275005592517,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "subtest": "12",
+        "pass_variance": 0.0,
+        "score_std": 0.14671048966511488,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "subtest": "13",
+        "pass_variance": 0.0,
+        "score_std": 0.1139588132226337,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "subtest": "14",
+        "pass_variance": 0.0,
+        "score_std": 0.1546939383683189,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T2",
+        "subtest": "15",
+        "pass_variance": 0.0,
+        "score_std": 0.10640295149299082,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "01",
+        "pass_variance": 0.0,
+        "score_std": 0.14238630942303093,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "02",
+        "pass_variance": 0.0,
+        "score_std": 0.1304469879555165,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "03",
+        "pass_variance": 0.0,
+        "score_std": 0.11432160532657178,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "04",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.20892422868909513,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "05",
+        "pass_variance": 0.0,
+        "score_std": 0.13473830373664042,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "06",
+        "pass_variance": 0.0,
+        "score_std": 0.12665970375599164,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "07",
+        "pass_variance": 0.0,
+        "score_std": 0.11938430010311704,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "08",
+        "pass_variance": 0.0,
+        "score_std": 0.16938147281604715,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "09",
+        "pass_variance": 0.0,
+        "score_std": 0.1249672673192247,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "10",
+        "pass_variance": 0.0,
+        "score_std": 0.11617690188184655,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "11",
+        "pass_variance": 0.0,
+        "score_std": 0.15733481441550215,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "12",
+        "pass_variance": 0.0,
+        "score_std": 0.12739723091356592,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "13",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.14803628350701023,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "14",
+        "pass_variance": 0.0,
+        "score_std": 0.13437813975660048,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "15",
+        "pass_variance": 0.0,
+        "score_std": 0.11629713752939437,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "16",
+        "pass_variance": 0.0,
+        "score_std": 0.14466303374854728,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "17",
+        "pass_variance": 0.0,
+        "score_std": 0.10109393932329093,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "18",
+        "pass_variance": 0.0,
+        "score_std": 0.13712476791341763,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "19",
+        "pass_variance": 0.0,
+        "score_std": 0.10561913290009488,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "20",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.15017222622996637,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "21",
+        "pass_variance": 0.0,
+        "score_std": 0.11556144482855947,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "22",
+        "pass_variance": 0.0,
+        "score_std": 0.1579041868419651,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "23",
+        "pass_variance": 0.1728395061728395,
+        "score_std": 0.18427613639439167,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "24",
+        "pass_variance": 0.0,
+        "score_std": 0.1024811786393416,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "25",
+        "pass_variance": 0.0,
+        "score_std": 0.14367225219012447,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "26",
+        "pass_variance": 0.0,
+        "score_std": 0.1597093714637101,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "27",
+        "pass_variance": 0.0,
+        "score_std": 0.15351140022812637,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "28",
+        "pass_variance": 0.0,
+        "score_std": 0.14045321263065366,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "29",
+        "pass_variance": 0.0,
+        "score_std": 0.1030343943533085,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "30",
+        "pass_variance": 0.0,
+        "score_std": 0.1629029003371997,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "31",
+        "pass_variance": 0.0,
+        "score_std": 0.1436879442007644,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "32",
+        "pass_variance": 0.0,
+        "score_std": 0.12232926928358882,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "33",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.21754336477023506,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "34",
+        "pass_variance": 0.0,
+        "score_std": 0.18499594590152516,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "35",
+        "pass_variance": 0.0,
+        "score_std": 0.16695320738695055,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "36",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.14787636644537364,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "37",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.23127828382254403,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "38",
+        "pass_variance": 0.0,
+        "score_std": 0.14156836502308218,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "39",
+        "pass_variance": 0.0,
+        "score_std": 0.13597175405662223,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "40",
+        "pass_variance": 0.0,
+        "score_std": 0.14284747542245158,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T3",
+        "subtest": "41",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.1804342584016081,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "subtest": "01",
+        "pass_variance": 0.0,
+        "score_std": 0.12586390357136643,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "subtest": "02",
+        "pass_variance": 0.0,
+        "score_std": 0.11830507539491927,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "subtest": "03",
+        "pass_variance": 0.0,
+        "score_std": 0.15684701007000812,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "subtest": "04",
+        "pass_variance": 0.0,
+        "score_std": 0.14377899879268588,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "subtest": "05",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.15050619321985018,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "subtest": "06",
+        "pass_variance": 0.0,
+        "score_std": 0.17123246057788094,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "subtest": "07",
+        "pass_variance": 0.0,
+        "score_std": 0.11615590576653621,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "subtest": "08",
+        "pass_variance": 0.1728395061728395,
+        "score_std": 0.18555707750540176,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "subtest": "09",
+        "pass_variance": 0.0,
+        "score_std": 0.14351920549417427,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "subtest": "10",
+        "pass_variance": 0.0,
+        "score_std": 0.10151280859399951,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "subtest": "11",
+        "pass_variance": 0.0,
+        "score_std": 0.1213130706523873,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "subtest": "12",
+        "pass_variance": 0.0,
+        "score_std": 0.19773856508900028,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "subtest": "13",
+        "pass_variance": 0.0,
+        "score_std": 0.1970625331596766,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T4",
+        "subtest": "14",
+        "pass_variance": 0.0,
+        "score_std": 0.1597752858714659,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "subtest": "01",
+        "pass_variance": 0.0,
+        "score_std": 0.1497997531686308,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "subtest": "02",
+        "pass_variance": 0.0,
+        "score_std": 0.14783662153426894,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "subtest": "03",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.15565749477301874,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "subtest": "04",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.1517799031899338,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "subtest": "05",
+        "pass_variance": 0.0,
+        "score_std": 0.1040581467316931,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "subtest": "06",
+        "pass_variance": 0.0,
+        "score_std": 0.11840280954707946,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "subtest": "07",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.21675129401410761,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "subtest": "08",
+        "pass_variance": 0.0,
+        "score_std": 0.11288404954631683,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "subtest": "09",
+        "pass_variance": 0.0,
+        "score_std": 0.11746166960826196,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "subtest": "10",
+        "pass_variance": 0.0,
+        "score_std": 0.13303766987187607,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "subtest": "11",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.16942522149612893,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "subtest": "12",
+        "pass_variance": 0.09876543209876547,
+        "score_std": 0.20335688236432586,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "subtest": "13",
+        "pass_variance": 0.0,
+        "score_std": 0.14543365803310077,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "subtest": "14",
+        "pass_variance": 0.0,
+        "score_std": 0.13855451572273092,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "subtest": "15",
+        "pass_variance": 0.0,
+        "score_std": 0.15947170692208062,
+        "n_runs": 9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "subtest": "01",
+        "pass_variance": 0.0,
+        "score_std": 0.1320112579374283,
+        "n_runs": 9
+      }
+    ]
+  }
+}

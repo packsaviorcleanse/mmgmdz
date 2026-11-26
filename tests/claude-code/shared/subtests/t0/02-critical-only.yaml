@@ -1,0 +1,8 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+name: Critical Rules Only
+description: B02 safety rules only (~55 lines) - minimum viable prompt
+extends_previous: false
+resources:
+  claude_md:
+    blocks:
+      - B02

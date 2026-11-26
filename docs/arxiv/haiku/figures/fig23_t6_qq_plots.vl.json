@@ -1,0 +1,207 @@
+{
+  "config": {
+    "font": "serif",
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 13,
+      "gridColor": "#e0e0e0",
+      "domainColor": "#333333"
+    },
+    "legend": {
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "title": {
+      "fontSize": 14,
+      "anchor": "start",
+      "fontWeight": "normal"
+    },
+    "view": {
+      "stroke": null,
+      "continuousWidth": 400,
+      "continuousHeight": 300,
+      "strokeWidth": 0
+    },
+    "mark": {
+      "tooltip": true
+    }
+  },
+  "layer": [
+    {
+      "data": {
+        "name": "data-8d5cec4a547837c7231cc67074c9ed0f"
+      },
+      "mark": {
+        "type": "line",
+        "color": "red",
+        "strokeDash": [
+          5,
+          5
+        ],
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "x": {
+          "field": "theoretical_quantile",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "observed_quantile",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "data": {
+        "name": "data-c31d4e08171dccedf9c241b6a29dad78"
+      },
+      "mark": {
+        "type": "circle",
+        "opacity": 0.7,
+        "size": 60
+      },
+      "encoding": {
+        "color": {
+          "field": "agent_model",
+          "scale": {
+            "domain": [
+              "claude-haiku-4-5"
+            ],
+            "range": [
+              "#E45756"
+            ]
+          },
+          "title": "Model",
+          "type": "nominal"
+        },
+        "tooltip": [
+          {
+            "field": "agent_model",
+            "title": "Model",
+            "type": "nominal"
+          },
+          {
+            "field": "tier",
+            "title": "Tier",
+            "type": "ordinal"
+          },
+          {
+            "field": "theoretical_quantile",
+            "format": ".2f",
+            "title": "Theoretical Q",
+            "type": "quantitative"
+          },
+          {
+            "field": "observed_quantile",
+            "format": ".2f",
+            "title": "Observed Q",
+            "type": "quantitative"
+          },
+          {
+            "field": "original_score",
+            "format": ".3f",
+            "title": "Original Score",
+            "type": "quantitative"
+          }
+        ],
+        "x": {
+          "field": "theoretical_quantile",
+          "scale": {
+            "zero": false
+          },
+          "title": "Theoretical Quantiles (Normal)",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "observed_quantile",
+          "scale": {
+            "zero": false
+          },
+          "title": "Observed Quantiles (Standardized Score)",
+          "type": "quantitative"
+        }
+      }
+    }
+  ],
+  "height": 350,
+  "title": "Q-Q Plots - T6 (Normal Distribution Assessment)",
+  "width": 400,
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.1.0.json",
+  "datasets": {
+    "data-8d5cec4a547837c7231cc67074c9ed0f": [
+      {
+        "theoretical_quantile": -2.3263478740408408,
+        "observed_quantile": -2.3263478740408408
+      },
+      {
+        "theoretical_quantile": 2.3263478740408408,
+        "observed_quantile": 2.3263478740408408
+      }
+    ],
+    "data-c31d4e08171dccedf9c241b6a29dad78": [
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "theoretical_quantile": -2.3263478740408408,
+        "observed_quantile": -1.6337058795706711,
+        "original_score": 0.625
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "theoretical_quantile": -1.1146510149326596,
+        "observed_quantile": -1.191801830178604,
+        "original_score": 0.68
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "theoretical_quantile": -0.6588376927361878,
+        "observed_quantile": -1.1114556393800472,
+        "original_score": 0.69
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "theoretical_quantile": -0.3120533220328322,
+        "observed_quantile": -0.2678206359951928,
+        "original_score": 0.7949999999999999
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "theoretical_quantile": 0.0,
+        "observed_quantile": 0.7097246853872581,
+        "original_score": 0.9166666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "theoretical_quantile": 0.31205332203283237,
+        "observed_quantile": 0.7525759871464894,
+        "original_score": 0.922
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "theoretical_quantile": 0.6588376927361878,
+        "observed_quantile": 0.827565765225143,
+        "original_score": 0.9313333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "theoretical_quantile": 1.1146510149326592,
+        "observed_quantile": 0.8704170669843734,
+        "original_score": 0.9366666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T6",
+        "theoretical_quantile": 2.3263478740408408,
+        "observed_quantile": 1.0445004803812488,
+        "original_score": 0.9583333333333334
+      }
+    ]
+  }
+}

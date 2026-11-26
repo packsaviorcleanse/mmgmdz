@@ -1,0 +1,6 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+name: "File + Shell"
+description: "File operations plus Bash"
+extends_previous: true
+tools:
+  enabled: [Read, Write, Edit, Glob, Grep, Bash]

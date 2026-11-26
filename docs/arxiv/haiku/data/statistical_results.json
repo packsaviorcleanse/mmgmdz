@@ -1,0 +1,1623 @@
+{
+  "pipeline_version": "1.0.0",
+  "config_version": "1.0.0",
+  "normality_tests": [
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T0",
+      "metric": "score",
+      "n": 216,
+      "w_statistic": 0.7926500283879129,
+      "p_value": 3.189233163851942e-16,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T0",
+      "metric": "impl_rate",
+      "n": 216,
+      "w_statistic": 0.6103690983005473,
+      "p_value": 7.220920281910784e-22,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T0",
+      "metric": "cost_usd",
+      "n": 216,
+      "w_statistic": 0.8250023566110423,
+      "p_value": 7.354333772418189e-15,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T0",
+      "metric": "duration_seconds",
+      "n": 216,
+      "w_statistic": 0.7031168161116181,
+      "p_value": 2.530661458566852e-19,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T0",
+      "metric": "r_prog",
+      "n": 216,
+      "w_statistic": 1.0,
+      "p_value": 1.0,
+      "is_normal": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T0",
+      "metric": "cfp",
+      "n": 216,
+      "w_statistic": 1.0,
+      "p_value": 1.0,
+      "is_normal": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T0",
+      "metric": "pr_revert_rate",
+      "n": 216,
+      "w_statistic": 1.0,
+      "p_value": 1.0,
+      "is_normal": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T1",
+      "metric": "score",
+      "n": 90,
+      "w_statistic": 0.900868330533668,
+      "p_value": 4.426876585717692e-06,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T1",
+      "metric": "impl_rate",
+      "n": 90,
+      "w_statistic": 0.8633427025460216,
+      "p_value": 1.2923102566498602e-07,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T1",
+      "metric": "cost_usd",
+      "n": 90,
+      "w_statistic": 0.8231452860760828,
+      "p_value": 5.321027037807498e-09,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T1",
+      "metric": "duration_seconds",
+      "n": 90,
+      "w_statistic": 0.7663604498121186,
+      "p_value": 1.1921182322272618e-10,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T1",
+      "metric": "r_prog",
+      "n": 90,
+      "w_statistic": 1.0,
+      "p_value": 1.0,
+      "is_normal": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T1",
+      "metric": "cfp",
+      "n": 90,
+      "w_statistic": 1.0,
+      "p_value": 1.0,
+      "is_normal": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T1",
+      "metric": "pr_revert_rate",
+      "n": 90,
+      "w_statistic": 1.0,
+      "p_value": 1.0,
+      "is_normal": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T2",
+      "metric": "score",
+      "n": 135,
+      "w_statistic": 0.9055929747224898,
+      "p_value": 9.961883025609777e-08,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T2",
+      "metric": "impl_rate",
+      "n": 135,
+      "w_statistic": 0.6984507366535104,
+      "p_value": 2.677907075917311e-15,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T2",
+      "metric": "cost_usd",
+      "n": 135,
+      "w_statistic": 0.8284532394831998,
+      "p_value": 2.944322383877651e-11,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T2",
+      "metric": "duration_seconds",
+      "n": 135,
+      "w_statistic": 0.6628729000452074,
+      "p_value": 3.5235648546063774e-16,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T2",
+      "metric": "r_prog",
+      "n": 135,
+      "w_statistic": 1.0,
+      "p_value": 1.0,
+      "is_normal": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T2",
+      "metric": "cfp",
+      "n": 135,
+      "w_statistic": 1.0,
+      "p_value": 1.0,
+      "is_normal": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T2",
+      "metric": "pr_revert_rate",
+      "n": 135,
+      "w_statistic": 1.0,
+      "p_value": 1.0,
+      "is_normal": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T3",
+      "metric": "score",
+      "n": 369,
+      "w_statistic": 0.8703828266193547,
+      "p_value": 5.080324802107252e-17,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T3",
+      "metric": "impl_rate",
+      "n": 369,
+      "w_statistic": 0.7049094340088069,
+      "p_value": 5.729172317076038e-25,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T3",
+      "metric": "cost_usd",
+      "n": 369,
+      "w_statistic": 0.8153497383904083,
+      "p_value": 3.071869774974999e-20,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T3",
+      "metric": "duration_seconds",
+      "n": 369,
+      "w_statistic": 0.6363470082053007,
+      "p_value": 3.016028159995736e-27,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T3",
+      "metric": "r_prog",
+      "n": 369,
+      "w_statistic": 1.0,
+      "p_value": 1.0,
+      "is_normal": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T3",
+      "metric": "cfp",
+      "n": 369,
+      "w_statistic": 1.0,
+      "p_value": 1.0,
+      "is_normal": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T3",
+      "metric": "pr_revert_rate",
+      "n": 369,
+      "w_statistic": 1.0,
+      "p_value": 1.0,
+      "is_normal": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T4",
+      "metric": "score",
+      "n": 126,
+      "w_statistic": 0.8600432789965871,
+      "p_value": 1.4807215583380777e-09,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T4",
+      "metric": "impl_rate",
+      "n": 125,
+      "w_statistic": 0.7915844943919699,
+      "p_value": 4.875994308224558e-12,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T4",
+      "metric": "cost_usd",
+      "n": 126,
+      "w_statistic": 0.8248155045372366,
+      "p_value": 6.052004023759801e-11,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T4",
+      "metric": "duration_seconds",
+      "n": 126,
+      "w_statistic": 0.6732797079474513,
+      "p_value": 2.288151853620352e-15,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T4",
+      "metric": "r_prog",
+      "n": 126,
+      "w_statistic": 1.0,
+      "p_value": 1.0,
+      "is_normal": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T4",
+      "metric": "cfp",
+      "n": 126,
+      "w_statistic": 1.0,
+      "p_value": 1.0,
+      "is_normal": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T4",
+      "metric": "pr_revert_rate",
+      "n": 126,
+      "w_statistic": 1.0,
+      "p_value": 1.0,
+      "is_normal": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T5",
+      "metric": "score",
+      "n": 135,
+      "w_statistic": 0.8722491674732463,
+      "p_value": 2.0271402495031355e-09,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T5",
+      "metric": "impl_rate",
+      "n": 135,
+      "w_statistic": 0.6407733966377223,
+      "p_value": 1.0800260679679773e-16,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T5",
+      "metric": "cost_usd",
+      "n": 135,
+      "w_statistic": 0.8933882116317696,
+      "p_value": 2.1980988246954957e-08,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T5",
+      "metric": "duration_seconds",
+      "n": 135,
+      "w_statistic": 0.7167153938997883,
+      "p_value": 8.117782739673059e-15,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T5",
+      "metric": "r_prog",
+      "n": 135,
+      "w_statistic": 1.0,
+      "p_value": 1.0,
+      "is_normal": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T5",
+      "metric": "cfp",
+      "n": 135,
+      "w_statistic": 1.0,
+      "p_value": 1.0,
+      "is_normal": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T5",
+      "metric": "pr_revert_rate",
+      "n": 135,
+      "w_statistic": 1.0,
+      "p_value": 1.0,
+      "is_normal": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T6",
+      "metric": "score",
+      "n": 9,
+      "w_statistic": 0.8260362654467966,
+      "p_value": 0.040303248663276996,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T6",
+      "metric": "impl_rate",
+      "n": 9,
+      "w_statistic": 0.8281502086685144,
+      "p_value": 0.04257002333212806,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T6",
+      "metric": "cost_usd",
+      "n": 9,
+      "w_statistic": 0.8469265945409672,
+      "p_value": 0.0689252796479799,
+      "is_normal": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T6",
+      "metric": "duration_seconds",
+      "n": 9,
+      "w_statistic": 0.8206746283229027,
+      "p_value": 0.035067907657748795,
+      "is_normal": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T6",
+      "metric": "r_prog",
+      "n": 9,
+      "w_statistic": 1.0,
+      "p_value": 1.0,
+      "is_normal": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T6",
+      "metric": "cfp",
+      "n": 9,
+      "w_statistic": 1.0,
+      "p_value": 1.0,
+      "is_normal": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T6",
+      "metric": "pr_revert_rate",
+      "n": 9,
+      "w_statistic": 1.0,
+      "p_value": 1.0,
+      "is_normal": true
+    }
+  ],
+  "omnibus_tests": [
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "pass_rate",
+      "n_groups": 7,
+      "h_statistic": 8.533805656157858,
+      "p_value": 0.2015433279830111,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "impl_rate",
+      "n_groups": 7,
+      "h_statistic": 5.831599204325011,
+      "p_value": 0.4423165864824725,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "duration_seconds",
+      "n_groups": 7,
+      "h_statistic": 6.742985202477939,
+      "p_value": 0.3452711648709942,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "r_prog",
+      "n_groups": 7,
+      "h_statistic": NaN,
+      "p_value": NaN,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "cfp",
+      "n_groups": 7,
+      "h_statistic": NaN,
+      "p_value": NaN,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "pr_revert_rate",
+      "n_groups": 7,
+      "h_statistic": NaN,
+      "p_value": NaN,
+      "is_significant": false
+    }
+  ],
+  "pairwise_comparisons": [
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T0",
+      "tier2": "T1",
+      "n1": 216,
+      "n2": 90,
+      "u_statistic": 9414.0,
+      "metric": "pass_rate",
+      "p_value_raw": 0.2748917001010466,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T1",
+      "tier2": "T2",
+      "n1": 90,
+      "n2": 135,
+      "u_statistic": 6007.5,
+      "metric": "pass_rate",
+      "p_value_raw": 0.6157168981935727,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T2",
+      "tier2": "T3",
+      "n1": 135,
+      "n2": 369,
+      "u_statistic": 24961.5,
+      "metric": "pass_rate",
+      "p_value_raw": 0.8887143574129042,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T3",
+      "tier2": "T4",
+      "n1": 369,
+      "n2": 126,
+      "u_statistic": 23233.5,
+      "metric": "pass_rate",
+      "p_value_raw": 0.9719182253721156,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T4",
+      "tier2": "T5",
+      "n1": 126,
+      "n2": 135,
+      "u_statistic": 8617.5,
+      "metric": "pass_rate",
+      "p_value_raw": 0.5381785104424389,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T5",
+      "tier2": "T6",
+      "n1": 135,
+      "n2": 9,
+      "u_statistic": 585.0,
+      "metric": "pass_rate",
+      "p_value_raw": 0.5669255511246724,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T0",
+      "tier2": "T6",
+      "n1": 216,
+      "n2": 9,
+      "u_statistic": 909.0,
+      "overall_contrast": true,
+      "metric": "pass_rate",
+      "p_value_raw": 0.43498269682446633,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T0",
+      "tier2": "T1",
+      "n1": 216,
+      "n2": 90,
+      "u_statistic": 9165.5,
+      "metric": "impl_rate",
+      "p_value_raw": 0.42995638770524236,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T1",
+      "tier2": "T2",
+      "n1": 90,
+      "n2": 135,
+      "u_statistic": 6303.5,
+      "metric": "impl_rate",
+      "p_value_raw": 0.6320355185747895,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T2",
+      "tier2": "T3",
+      "n1": 135,
+      "n2": 369,
+      "u_statistic": 22886.5,
+      "metric": "impl_rate",
+      "p_value_raw": 0.16113942700322237,
+      "p_value": 0.9668365620193342,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T3",
+      "tier2": "T4",
+      "n1": 369,
+      "n2": 125,
+      "u_statistic": 22344.0,
+      "metric": "impl_rate",
+      "p_value_raw": 0.6009121671256568,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T4",
+      "tier2": "T5",
+      "n1": 125,
+      "n2": 135,
+      "u_statistic": 8923.5,
+      "metric": "impl_rate",
+      "p_value_raw": 0.4206180079875754,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T5",
+      "tier2": "T6",
+      "n1": 135,
+      "n2": 9,
+      "u_statistic": 625.5,
+      "metric": "impl_rate",
+      "p_value_raw": 0.8847563835244711,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T0",
+      "tier2": "T1",
+      "n1": 216,
+      "n2": 90,
+      "u_statistic": 9014.0,
+      "metric": "duration_seconds",
+      "p_value_raw": 0.3171207140765103,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T1",
+      "tier2": "T2",
+      "n1": 90,
+      "n2": 135,
+      "u_statistic": 6555.0,
+      "metric": "duration_seconds",
+      "p_value_raw": 0.31615510217565024,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T2",
+      "tier2": "T3",
+      "n1": 135,
+      "n2": 369,
+      "u_statistic": 26455.0,
+      "metric": "duration_seconds",
+      "p_value_raw": 0.2853164894697192,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T3",
+      "tier2": "T4",
+      "n1": 369,
+      "n2": 126,
+      "u_statistic": 22779.0,
+      "metric": "duration_seconds",
+      "p_value_raw": 0.735939577658595,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T4",
+      "tier2": "T5",
+      "n1": 126,
+      "n2": 135,
+      "u_statistic": 7956.0,
+      "metric": "duration_seconds",
+      "p_value_raw": 0.36809605112307864,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T5",
+      "tier2": "T6",
+      "n1": 135,
+      "n2": 9,
+      "u_statistic": 557.0,
+      "metric": "duration_seconds",
+      "p_value_raw": 0.6798584410900206,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T0",
+      "tier2": "T1",
+      "n1": 216,
+      "n2": 90,
+      "u_statistic": 9720.0,
+      "metric": "r_prog",
+      "p_value_raw": 1.0,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T1",
+      "tier2": "T2",
+      "n1": 90,
+      "n2": 135,
+      "u_statistic": 6075.0,
+      "metric": "r_prog",
+      "p_value_raw": 1.0,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T2",
+      "tier2": "T3",
+      "n1": 135,
+      "n2": 369,
+      "u_statistic": 24907.5,
+      "metric": "r_prog",
+      "p_value_raw": 1.0,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T3",
+      "tier2": "T4",
+      "n1": 369,
+      "n2": 126,
+      "u_statistic": 23247.0,
+      "metric": "r_prog",
+      "p_value_raw": 1.0,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T4",
+      "tier2": "T5",
+      "n1": 126,
+      "n2": 135,
+      "u_statistic": 8505.0,
+      "metric": "r_prog",
+      "p_value_raw": 1.0,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T5",
+      "tier2": "T6",
+      "n1": 135,
+      "n2": 9,
+      "u_statistic": 607.5,
+      "metric": "r_prog",
+      "p_value_raw": 1.0,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T0",
+      "tier2": "T1",
+      "n1": 216,
+      "n2": 90,
+      "u_statistic": 9720.0,
+      "metric": "cfp",
+      "p_value_raw": 1.0,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T1",
+      "tier2": "T2",
+      "n1": 90,
+      "n2": 135,
+      "u_statistic": 6075.0,
+      "metric": "cfp",
+      "p_value_raw": 1.0,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T2",
+      "tier2": "T3",
+      "n1": 135,
+      "n2": 369,
+      "u_statistic": 24907.5,
+      "metric": "cfp",
+      "p_value_raw": 1.0,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T3",
+      "tier2": "T4",
+      "n1": 369,
+      "n2": 126,
+      "u_statistic": 23247.0,
+      "metric": "cfp",
+      "p_value_raw": 1.0,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T4",
+      "tier2": "T5",
+      "n1": 126,
+      "n2": 135,
+      "u_statistic": 8505.0,
+      "metric": "cfp",
+      "p_value_raw": 1.0,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T5",
+      "tier2": "T6",
+      "n1": 135,
+      "n2": 9,
+      "u_statistic": 607.5,
+      "metric": "cfp",
+      "p_value_raw": 1.0,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T0",
+      "tier2": "T1",
+      "n1": 216,
+      "n2": 90,
+      "u_statistic": 9720.0,
+      "metric": "pr_revert_rate",
+      "p_value_raw": 1.0,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T1",
+      "tier2": "T2",
+      "n1": 90,
+      "n2": 135,
+      "u_statistic": 6075.0,
+      "metric": "pr_revert_rate",
+      "p_value_raw": 1.0,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T2",
+      "tier2": "T3",
+      "n1": 135,
+      "n2": 369,
+      "u_statistic": 24907.5,
+      "metric": "pr_revert_rate",
+      "p_value_raw": 1.0,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T3",
+      "tier2": "T4",
+      "n1": 369,
+      "n2": 126,
+      "u_statistic": 23247.0,
+      "metric": "pr_revert_rate",
+      "p_value_raw": 1.0,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T4",
+      "tier2": "T5",
+      "n1": 126,
+      "n2": 135,
+      "u_statistic": 8505.0,
+      "metric": "pr_revert_rate",
+      "p_value_raw": 1.0,
+      "p_value": 1.0,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier1": "T5",
+      "tier2": "T6",
+      "n1": 135,
+      "n2": 9,
+      "u_statistic": 607.5,
+      "metric": "pr_revert_rate",
+      "p_value_raw": 1.0,
+      "p_value": 1.0,
+      "is_significant": false
+    }
+  ],
+  "effect_sizes": [
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "pass_rate",
+      "tier1": "T0",
+      "tier2": "T1",
+      "cliffs_delta": 0.03148148148148148,
+      "ci_low": -0.025,
+      "ci_high": 0.07685185185185185,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "impl_rate",
+      "tier1": "T0",
+      "tier2": "T1",
+      "cliffs_delta": 0.05704732510288066,
+      "ci_low": -0.09030106251532416,
+      "ci_high": 0.1951992697554513,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "duration_seconds",
+      "tier1": "T0",
+      "tier2": "T1",
+      "cliffs_delta": 0.07263374485596708,
+      "ci_low": -0.06914271737282142,
+      "ci_high": 0.21292123246980887,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "r_prog",
+      "tier1": "T0",
+      "tier2": "T1",
+      "cliffs_delta": 0.0,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "cfp",
+      "tier1": "T0",
+      "tier2": "T1",
+      "cliffs_delta": 0.0,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "pr_revert_rate",
+      "tier1": "T0",
+      "tier2": "T1",
+      "cliffs_delta": 0.0,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "pass_rate",
+      "tier1": "T1",
+      "tier2": "T2",
+      "cliffs_delta": 0.011111111111111112,
+      "ci_low": -0.025925925925925925,
+      "ci_high": 0.06296296296296296,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "impl_rate",
+      "tier1": "T1",
+      "tier2": "T2",
+      "cliffs_delta": -0.03761316872427983,
+      "ci_low": -0.18907084120662554,
+      "ci_high": 0.11961794015983881,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "duration_seconds",
+      "tier1": "T1",
+      "tier2": "T2",
+      "cliffs_delta": -0.07901234567901234,
+      "ci_low": -0.2294650205761317,
+      "ci_high": 0.08049382716049383,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "r_prog",
+      "tier1": "T1",
+      "tier2": "T2",
+      "cliffs_delta": 0.0,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "cfp",
+      "tier1": "T1",
+      "tier2": "T2",
+      "cliffs_delta": 0.0,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "pr_revert_rate",
+      "tier1": "T1",
+      "tier2": "T2",
+      "cliffs_delta": 0.0,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "pass_rate",
+      "tier1": "T2",
+      "tier2": "T3",
+      "cliffs_delta": -0.002168021680216802,
+      "ci_low": -0.02710027100271003,
+      "ci_high": 0.035591689250225836,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "impl_rate",
+      "tier1": "T2",
+      "tier2": "T3",
+      "cliffs_delta": 0.0811402188095955,
+      "ci_low": -0.03486792851884952,
+      "ci_high": 0.19444113657422127,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "duration_seconds",
+      "tier1": "T2",
+      "tier2": "T3",
+      "cliffs_delta": -0.06212988055806484,
+      "ci_low": -0.1828565693064338,
+      "ci_high": 0.06258050808487639,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "r_prog",
+      "tier1": "T2",
+      "tier2": "T3",
+      "cliffs_delta": 0.0,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "cfp",
+      "tier1": "T2",
+      "tier2": "T3",
+      "cliffs_delta": 0.0,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "pr_revert_rate",
+      "tier1": "T2",
+      "tier2": "T3",
+      "cliffs_delta": 0.0,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "pass_rate",
+      "tier1": "T3",
+      "tier2": "T4",
+      "cliffs_delta": 0.0005807200929152149,
+      "ci_low": -0.03948896631823461,
+      "ci_high": 0.024583817266744093,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "impl_rate",
+      "tier1": "T3",
+      "tier2": "T4",
+      "cliffs_delta": 0.031154471544715446,
+      "ci_low": -0.09374525745257453,
+      "ci_high": 0.15084595179254817,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "duration_seconds",
+      "tier1": "T3",
+      "tier2": "T4",
+      "cliffs_delta": 0.02013162988772745,
+      "ci_low": -0.10644911585954278,
+      "ci_high": 0.14252395882360253,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "r_prog",
+      "tier1": "T3",
+      "tier2": "T4",
+      "cliffs_delta": 0.0,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "cfp",
+      "tier1": "T3",
+      "tier2": "T4",
+      "cliffs_delta": 0.0,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "pr_revert_rate",
+      "tier1": "T3",
+      "tier2": "T4",
+      "cliffs_delta": 0.0,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "pass_rate",
+      "tier1": "T4",
+      "tier2": "T5",
+      "cliffs_delta": -0.013227513227513227,
+      "ci_low": -0.05767195767195767,
+      "ci_high": 0.025925925925925925,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "impl_rate",
+      "tier1": "T4",
+      "tier2": "T5",
+      "cliffs_delta": -0.0576,
+      "ci_low": -0.19637976808639268,
+      "ci_high": 0.08204456032546727,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "duration_seconds",
+      "tier1": "T4",
+      "tier2": "T5",
+      "cliffs_delta": 0.06455026455026455,
+      "ci_low": -0.07656837205113083,
+      "ci_high": 0.20291819402333847,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "r_prog",
+      "tier1": "T4",
+      "tier2": "T5",
+      "cliffs_delta": 0.0,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "cfp",
+      "tier1": "T4",
+      "tier2": "T5",
+      "cliffs_delta": 0.0,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "pr_revert_rate",
+      "tier1": "T4",
+      "tier2": "T5",
+      "cliffs_delta": 0.0,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "pass_rate",
+      "tier1": "T5",
+      "tier2": "T6",
+      "cliffs_delta": 0.037037037037037035,
+      "ci_low": 0.014814814814814815,
+      "ci_high": 0.08148148148148149,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "impl_rate",
+      "tier1": "T5",
+      "tier2": "T6",
+      "cliffs_delta": -0.02962962962962963,
+      "ci_low": -0.30904126302455964,
+      "ci_high": 0.29640324315814165,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "duration_seconds",
+      "tier1": "T5",
+      "tier2": "T6",
+      "cliffs_delta": 0.0831275720164609,
+      "ci_low": -0.12263374485596708,
+      "ci_high": 0.2839506172839506,
+      "is_significant": false
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "r_prog",
+      "tier1": "T5",
+      "tier2": "T6",
+      "cliffs_delta": 0.0,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "cfp",
+      "tier1": "T5",
+      "tier2": "T6",
+      "cliffs_delta": 0.0,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "pr_revert_rate",
+      "tier1": "T5",
+      "tier2": "T6",
+      "cliffs_delta": 0.0,
+      "ci_low": NaN,
+      "ci_high": NaN,
+      "is_significant": true
+    }
+  ],
+  "power_analysis": [
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "pass_rate",
+      "tier1": "T0",
+      "tier2": "T1",
+      "n1": 216,
+      "n2": 90,
+      "observed_delta": 0.03148148148148148,
+      "power_at_observed": 0.0692,
+      "power_at_medium_0_3": 0.9887
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "pass_rate",
+      "tier1": "T1",
+      "tier2": "T2",
+      "n1": 90,
+      "n2": 135,
+      "observed_delta": 0.011111111111111112,
+      "power_at_observed": 0.0537,
+      "power_at_medium_0_3": 0.9746
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "pass_rate",
+      "tier1": "T2",
+      "tier2": "T3",
+      "n1": 135,
+      "n2": 369,
+      "observed_delta": -0.002168021680216802,
+      "power_at_observed": 0.0495,
+      "power_at_medium_0_3": 0.9995
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "pass_rate",
+      "tier1": "T3",
+      "tier2": "T4",
+      "n1": 369,
+      "n2": 126,
+      "observed_delta": 0.0005807200929152149,
+      "power_at_observed": 0.0527,
+      "power_at_medium_0_3": 0.9994
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "pass_rate",
+      "tier1": "T4",
+      "tier2": "T5",
+      "n1": 126,
+      "n2": 135,
+      "observed_delta": -0.013227513227513227,
+      "power_at_observed": 0.0496,
+      "power_at_medium_0_3": 0.9898
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "pass_rate",
+      "tier1": "T5",
+      "tier2": "T6",
+      "n1": 135,
+      "n2": 9,
+      "observed_delta": 0.037037037037037035,
+      "power_at_observed": 0.0541,
+      "power_at_medium_0_3": 0.3247
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric": "pass_rate_omnibus",
+      "tier1": "T0",
+      "tier2": "T6",
+      "n1": 1080,
+      "n2": null,
+      "observed_delta": null,
+      "power_at_observed": null,
+      "power_at_medium_0_3": 1.0
+    }
+  ],
+  "correlations": [
+    {
+      "model": "claude-haiku-4-5",
+      "metric1": "score",
+      "metric2": "cost_usd",
+      "n": 1080,
+      "spearman_rho": -0.49338666386334223,
+      "p_value": 2.4583944197362696e-67,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric1": "score",
+      "metric2": "total_tokens",
+      "n": 1080,
+      "spearman_rho": -0.37826783510659623,
+      "p_value": 4.553806198555009e-38,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric1": "score",
+      "metric2": "duration_seconds",
+      "n": 1080,
+      "spearman_rho": -0.344147536600229,
+      "p_value": 2.174001998815084e-31,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric1": "score",
+      "metric2": "impl_rate",
+      "n": 1079,
+      "spearman_rho": 0.8172196380159986,
+      "p_value": 5.165860286374159e-260,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric1": "impl_rate",
+      "metric2": "cost_usd",
+      "n": 1079,
+      "spearman_rho": -0.540393130430478,
+      "p_value": 7.705302132576906e-83,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric1": "impl_rate",
+      "metric2": "duration_seconds",
+      "n": 1079,
+      "spearman_rho": -0.4541839210953398,
+      "p_value": 4.976503275921499e-56,
+      "is_significant": true
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "metric1": "cost_usd",
+      "metric2": "total_tokens",
+      "n": 1080,
+      "spearman_rho": 0.8658610664210289,
+      "p_value": 0.0,
+      "is_significant": true
+    }
+  ],
+  "tier_descriptives": [
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T0",
+      "n": 216,
+      "pass_rate": 0.9351851851851852,
+      "mean_cost": 0.10948190231481482,
+      "median_cost": 0.06998080000000001,
+      "cop": 0.11706975693069306
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T1",
+      "n": 90,
+      "pass_rate": 0.9666666666666667,
+      "mean_cost": 0.1132246338888889,
+      "median_cost": 0.07227549999999999,
+      "cop": 0.11712893160919541
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T2",
+      "n": 135,
+      "pass_rate": 0.9777777777777777,
+      "mean_cost": 0.11027858259259256,
+      "median_cost": 0.07269495000000001,
+      "cop": 0.11278491401515148
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T3",
+      "n": 369,
+      "pass_rate": 0.975609756097561,
+      "mean_cost": 0.113938745799458,
+      "median_cost": 0.07028115,
+      "cop": 0.11678721444444444
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T4",
+      "n": 126,
+      "pass_rate": 0.9761904761904762,
+      "mean_cost": 0.11862626468253969,
+      "median_cost": 0.0774225,
+      "cop": 0.12151958821138212
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T5",
+      "n": 135,
+      "pass_rate": 0.9629629629629629,
+      "mean_cost": 0.11944171296296296,
+      "median_cost": 0.09495870000000001,
+      "cop": 0.12403562500000001
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "T6",
+      "n": 9,
+      "pass_rate": 1.0,
+      "mean_cost": 0.16180843333333333,
+      "median_cost": 0.12003205000000003,
+      "cop": 0.16180843333333333
+    },
+    {
+      "model": "claude-haiku-4-5",
+      "tier": "frontier",
+      "n": 1080,
+      "pass_rate": null,
+      "mean_cost": null,
+      "median_cost": null,
+      "cop": 0.11278491401515148,
+      "frontier_tier": "T2"
+    }
+  ],
+  "interaction_tests": [
+    {
+      "metric": "score",
+      "effect": "agent_model",
+      "h_statistic": 0.0,
+      "df": 0,
+      "p_value": NaN,
+      "is_significant": false
+    },
+    {
+      "metric": "score",
+      "effect": "tier",
+      "h_statistic": 10.568142614162408,
+      "df": 6,
+      "p_value": 0.10267624255723728,
+      "is_significant": false
+    },
+    {
+      "metric": "score",
+      "effect": "interaction",
+      "h_statistic": 0.0,
+      "df": 0,
+      "p_value": NaN,
+      "is_significant": false
+    },
+    {
+      "metric": "impl_rate",
+      "effect": "agent_model",
+      "h_statistic": 0.0,
+      "df": 0,
+      "p_value": NaN,
+      "is_significant": false
+    },
+    {
+      "metric": "impl_rate",
+      "effect": "tier",
+      "h_statistic": 5.831599204324929,
+      "df": 6,
+      "p_value": 0.44231658648248195,
+      "is_significant": false
+    },
+    {
+      "metric": "impl_rate",
+      "effect": "interaction",
+      "h_statistic": 0.0,
+      "df": 0,
+      "p_value": NaN,
+      "is_significant": false
+    },
+    {
+      "metric": "cost_usd",
+      "effect": "agent_model",
+      "h_statistic": 0.0,
+      "df": 0,
+      "p_value": NaN,
+      "is_significant": false
+    },
+    {
+      "metric": "cost_usd",
+      "effect": "tier",
+      "h_statistic": 8.45925678078137,
+      "df": 6,
+      "p_value": 0.20634962241472188,
+      "is_significant": false
+    },
+    {
+      "metric": "cost_usd",
+      "effect": "interaction",
+      "h_statistic": 0.0,
+      "df": 0,
+      "p_value": NaN,
+      "is_significant": false
+    },
+    {
+      "metric": "duration_seconds",
+      "effect": "agent_model",
+      "h_statistic": 0.0,
+      "df": 0,
+      "p_value": NaN,
+      "is_significant": false
+    },
+    {
+      "metric": "duration_seconds",
+      "effect": "tier",
+      "h_statistic": 6.7429852024779295,
+      "df": 6,
+      "p_value": 0.3452711648709952,
+      "is_significant": false
+    },
+    {
+      "metric": "duration_seconds",
+      "effect": "interaction",
+      "h_statistic": 0.0,
+      "df": 0,
+      "p_value": NaN,
+      "is_significant": false
+    }
+  ]
+}

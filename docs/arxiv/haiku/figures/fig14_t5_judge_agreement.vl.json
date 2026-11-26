@@ -1,0 +1,1337 @@
+{
+  "config": {
+    "font": "serif",
+    "axis": {
+      "labelFontSize": 11,
+      "titleFontSize": 13,
+      "gridColor": "#e0e0e0",
+      "domainColor": "#333333"
+    },
+    "legend": {
+      "labelFontSize": 11,
+      "titleFontSize": 12
+    },
+    "title": {
+      "fontSize": 14,
+      "anchor": "start",
+      "fontWeight": "normal"
+    },
+    "view": {
+      "stroke": null,
+      "continuousWidth": 400,
+      "continuousHeight": 300
+    },
+    "mark": {
+      "tooltip": true
+    }
+  },
+  "data": {
+    "name": "data-d70cd92f25d6d91805804353c4703a3d"
+  },
+  "facet": {
+    "column": {
+      "field": "pair_label",
+      "sort": [
+        "Judge 1 vs 2",
+        "Judge 2 vs 3",
+        "Judge 1 vs 3"
+      ],
+      "title": null,
+      "type": "nominal"
+    },
+    "row": {
+      "field": "agent_model",
+      "title": "Agent Model",
+      "type": "nominal"
+    }
+  },
+  "spec": {
+    "mark": {
+      "type": "circle",
+      "opacity": 0.6,
+      "size": 60
+    },
+    "encoding": {
+      "tooltip": [
+        {
+          "field": "pair_label",
+          "title": "Comparison",
+          "type": "nominal"
+        },
+        {
+          "field": "judge_x",
+          "title": "Judge",
+          "type": "nominal"
+        },
+        {
+          "field": "score_x",
+          "format": ".3f",
+          "title": "Score X",
+          "type": "quantitative"
+        },
+        {
+          "field": "judge_y",
+          "title": "Judge",
+          "type": "nominal"
+        },
+        {
+          "field": "score_y",
+          "format": ".3f",
+          "title": "Score Y",
+          "type": "quantitative"
+        }
+      ],
+      "x": {
+        "field": "score_x",
+        "scale": {
+          "domain": [
+            0.55,
+            1.0
+          ]
+        },
+        "title": "First Judge Score",
+        "type": "quantitative"
+      },
+      "y": {
+        "field": "score_y",
+        "scale": {
+          "domain": [
+            0.25,
+            1.0
+          ]
+        },
+        "title": "Second Judge Score",
+        "type": "quantitative"
+      }
+    },
+    "height": 250,
+    "width": 250
+  },
+  "resolve": {
+    "scale": {
+      "x": "shared",
+      "y": "shared"
+    }
+  },
+  "title": "Inter-Judge Score Agreement - T5",
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.1.0.json",
+  "datasets": {
+    "data-d70cd92f25d6d91805804353c4703a3d": [
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8683333333333333,
+        "score_y": 0.9386666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.835,
+        "score_y": 0.9
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8849999999999999,
+        "score_y": 0.8996666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8816666666666667,
+        "score_y": 0.9176666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8716666666666667,
+        "score_y": 0.9199999999999999
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8583333333333334,
+        "score_y": 0.9366666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.785,
+        "score_y": 0.6153333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8649999999999999,
+        "score_y": 0.8729999999999999
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8683333333333333,
+        "score_y": 0.9095333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8816666666666667,
+        "score_y": 0.9325333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.7883333333333334,
+        "score_y": 0.8816666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8816666666666667,
+        "score_y": 0.9279999999999999
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.9,
+        "score_y": 0.8783333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.9033333333333333,
+        "score_y": 0.9278666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8483333333333333,
+        "score_y": 0.9395333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.88,
+        "score_y": 0.9216666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8933333333333334,
+        "score_y": 0.9363333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8583333333333334,
+        "score_y": 0.93
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8616666666666667,
+        "score_y": 0.9333333333333332
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8716666666666667,
+        "score_y": 0.9169999999999999
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8250000000000001,
+        "score_y": 0.6425
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.9033333333333333,
+        "score_y": 0.9396666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8516666666666667,
+        "score_y": 0.875
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8383333333333334,
+        "score_y": 0.9353333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8516666666666667,
+        "score_y": 0.8113333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.9066666666666666,
+        "score_y": 0.9390000000000001
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8616666666666667,
+        "score_y": 0.875
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.9,
+        "score_y": 0.9213333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8383333333333334,
+        "score_y": 0.9380000000000001
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8716666666666667,
+        "score_y": 0.8986666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8683333333333333,
+        "score_y": 0.9650000000000001
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8283333333333333,
+        "score_y": 0.597
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8616666666666667,
+        "score_y": 0.9355333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8716666666666667,
+        "score_y": 0.9166666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8783333333333333,
+        "score_y": 0.9146666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.9066666666666667,
+        "score_y": 0.5943333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.9033333333333333,
+        "score_y": 0.9336666666666668
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.9233333333333333,
+        "score_y": 0.8855333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8683333333333333,
+        "score_y": 0.89
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8816666666666667,
+        "score_y": 0.9373333333333335
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8649999999999999,
+        "score_y": 0.9395333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8850000000000001,
+        "score_y": 0.9125
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.91,
+        "score_y": 0.9333333333333332
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.85,
+        "score_y": 0.953
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 2",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 2",
+        "score_x": 0.8683333333333333,
+        "score_y": 0.843
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9386666666666666,
+        "score_y": 0.7566666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9,
+        "score_y": 0.65
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.8996666666666666,
+        "score_y": 0.7600000000000001
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9176666666666667,
+        "score_y": 0.7966666666666665
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9199999999999999,
+        "score_y": 0.7866666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9366666666666666,
+        "score_y": 0.47666666666666674
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.6153333333333334,
+        "score_y": 0.8433333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.8729999999999999,
+        "score_y": 0.79
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9095333333333334,
+        "score_y": 0.43
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9325333333333333,
+        "score_y": 0.3066666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.8816666666666667,
+        "score_y": 0.7066666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9279999999999999,
+        "score_y": 0.8133333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.8783333333333333,
+        "score_y": 0.8666666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9278666666666666,
+        "score_y": 0.8566666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9395333333333333,
+        "score_y": 0.82
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9216666666666667,
+        "score_y": 0.8566666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9363333333333334,
+        "score_y": 0.82
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.93,
+        "score_y": 0.7383333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9333333333333332,
+        "score_y": 0.4566666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9169999999999999,
+        "score_y": 0.7383333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.6425,
+        "score_y": 0.31666666666666665
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9396666666666667,
+        "score_y": 0.8233333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.875,
+        "score_y": 0.8566666666666668
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9353333333333333,
+        "score_y": 0.8233333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.8113333333333334,
+        "score_y": 0.8033333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9390000000000001,
+        "score_y": 0.4466666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.875,
+        "score_y": 0.8133333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9213333333333334,
+        "score_y": 0.87
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9380000000000001,
+        "score_y": 0.84
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.8986666666666666,
+        "score_y": 0.7333333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9650000000000001,
+        "score_y": 0.79
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.597,
+        "score_y": 0.8233333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9355333333333333,
+        "score_y": 0.6083333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9166666666666666,
+        "score_y": 0.5533333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9146666666666666,
+        "score_y": 0.82
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.5943333333333333,
+        "score_y": 0.49
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9336666666666668,
+        "score_y": 0.75
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.8855333333333334,
+        "score_y": 0.5133333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.89,
+        "score_y": 0.6266666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9373333333333335,
+        "score_y": 0.79
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9395333333333333,
+        "score_y": 0.7816666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9125,
+        "score_y": 0.4266666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.9333333333333332,
+        "score_y": 0.8466666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.953,
+        "score_y": 0.5333333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 2 vs 3",
+        "judge_x": "Judge 2",
+        "judge_y": "Judge 3",
+        "score_x": 0.843,
+        "score_y": 0.5
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8683333333333333,
+        "score_y": 0.7566666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.835,
+        "score_y": 0.65
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8849999999999999,
+        "score_y": 0.7600000000000001
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8816666666666667,
+        "score_y": 0.7966666666666665
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8716666666666667,
+        "score_y": 0.7866666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8583333333333334,
+        "score_y": 0.47666666666666674
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.785,
+        "score_y": 0.8433333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8649999999999999,
+        "score_y": 0.79
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8683333333333333,
+        "score_y": 0.43
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8816666666666667,
+        "score_y": 0.3066666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.7883333333333334,
+        "score_y": 0.7066666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8816666666666667,
+        "score_y": 0.8133333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.9,
+        "score_y": 0.8666666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.9033333333333333,
+        "score_y": 0.8566666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8483333333333333,
+        "score_y": 0.82
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.88,
+        "score_y": 0.8566666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8933333333333334,
+        "score_y": 0.82
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8583333333333334,
+        "score_y": 0.7383333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8616666666666667,
+        "score_y": 0.4566666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8716666666666667,
+        "score_y": 0.7383333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8250000000000001,
+        "score_y": 0.31666666666666665
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.9033333333333333,
+        "score_y": 0.8233333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8516666666666667,
+        "score_y": 0.8566666666666668
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8383333333333334,
+        "score_y": 0.8233333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8516666666666667,
+        "score_y": 0.8033333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.9066666666666666,
+        "score_y": 0.4466666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8616666666666667,
+        "score_y": 0.8133333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.9,
+        "score_y": 0.87
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8383333333333334,
+        "score_y": 0.84
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8716666666666667,
+        "score_y": 0.7333333333333334
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8683333333333333,
+        "score_y": 0.79
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8283333333333333,
+        "score_y": 0.8233333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8616666666666667,
+        "score_y": 0.6083333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8716666666666667,
+        "score_y": 0.5533333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8783333333333333,
+        "score_y": 0.82
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.9066666666666667,
+        "score_y": 0.49
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.9033333333333333,
+        "score_y": 0.75
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.9233333333333333,
+        "score_y": 0.5133333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8683333333333333,
+        "score_y": 0.6266666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8816666666666667,
+        "score_y": 0.79
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8649999999999999,
+        "score_y": 0.7816666666666666
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8850000000000001,
+        "score_y": 0.4266666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.91,
+        "score_y": 0.8466666666666667
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.85,
+        "score_y": 0.5333333333333333
+      },
+      {
+        "agent_model": "claude-haiku-4-5",
+        "tier": "T5",
+        "pair_label": "Judge 1 vs 3",
+        "judge_x": "Judge 1",
+        "judge_y": "Judge 3",
+        "score_x": 0.8683333333333333,
+        "score_y": 0.5
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+# Scylla Code Owners
+#
+# This file defines code ownership for automatic review assignment.
+# Each line is a file pattern followed by one or more owners.
+#
+# More info: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Default owners for everything in the repo
+# This is a fallback and will be overridden by more specific rules below
+* @HomericIntelligence/scylla-maintainers
+
+# Core configuration and documentation
+/AGENTS.md @HomericIntelligence/scylla-maintainers
+/CLAUDE.md @HomericIntelligence/scylla-maintainers
+/CONTRIBUTING.md @HomericIntelligence/scylla-maintainers
+/README.md @HomericIntelligence/scylla-maintainers
+/LICENSE @HomericIntelligence/scylla-maintainers
+/.gitignore @HomericIntelligence/scylla-maintainers
+
+# Project configuration files
+/pyproject.toml @HomericIntelligence/scylla-maintainers
+/pixi.toml @HomericIntelligence/scylla-maintainers
+/.pre-commit-config.yaml @HomericIntelligence/scylla-maintainers
+
+# GitHub workflows and templates
+/.github/ @HomericIntelligence/scylla-maintainers
+
+# Docker configuration
+/docker/ @HomericIntelligence/scylla-maintainers
+
+# Agent configurations and hierarchy
+/.claude/ @HomericIntelligence/scylla-maintainers
+
+# Model configurations
+/config/models/ @HomericIntelligence/scylla-maintainers
+
+# JSON schemas
+/schemas/ @HomericIntelligence/scylla-maintainers
+
+# Documentation
+/docs/ @HomericIntelligence/scylla-maintainers
+
+# Core Python modules - require maintainer review
+/src/scylla/core/ @HomericIntelligence/scylla-maintainers
+/src/scylla/config/ @HomericIntelligence/scylla-maintainers
+
+# Adapters - LLM integration layer
+/src/scylla/adapters/ @HomericIntelligence/scylla-maintainers
+
+# Execution engine
+/src/scylla/executor/ @HomericIntelligence/scylla-maintainers
+
+# E2E evaluation framework
+/src/scylla/e2e/ @HomericIntelligence/scylla-maintainers
+
+# LLM Judge system
+/src/scylla/judge/ @HomericIntelligence/scylla-maintainers
+
+# Metrics calculation
+/src/scylla/metrics/ @HomericIntelligence/scylla-maintainers
+
+# Statistical analysis and reporting
+/src/scylla/analysis/ @HomericIntelligence/scylla-maintainers
+/src/scylla/reporting/ @HomericIntelligence/scylla-maintainers
+
+# CLI interface
+/src/scylla/cli/ @HomericIntelligence/scylla-maintainers
+
+# Discovery (automation/ package removed in PR #1914)
+/src/scylla/discovery/ @HomericIntelligence/scylla-maintainers
+
+# Tests - require review from code owner + test coverage verification
+/tests/ @HomericIntelligence/scylla-maintainers
+
+# Scripts and utilities
+/scripts/ @HomericIntelligence/scylla-maintainers
+
+# Environment configuration (review required for security)
+/.env.example @HomericIntelligence/scylla-maintainers

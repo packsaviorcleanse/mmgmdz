@@ -1,0 +1,6 @@
+# ShellCheck configuration for Scylla
+#
+# Template-specific suppressions (SC2034, SC2154, SC1036, SC1088) are scoped to:
+#   scylla/e2e/templates/.shellcheckrc
+#
+# SC1091 is suppressed per-invocation via args in .pre-commit-config.yaml

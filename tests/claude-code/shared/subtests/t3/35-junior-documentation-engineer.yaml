@@ -1,0 +1,8 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+name: junior-documentation-engineer
+description: 'L5 agent: junior-documentation-engineer'
+extends_previous: true
+resources:
+  agents:
+    levels:
+      - 5
